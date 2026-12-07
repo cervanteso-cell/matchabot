@@ -1,6 +1,6 @@
 {
   "name": "@rakazo/desktop",
-  "productName": "Rakazo",
+  "productName": "Matcha bot",
   "version": "0.20.0",
   "author": {
     "name": "Rakazo"
@@ -84,8 +84,8 @@
       "entitlements": "assets/entitlements.mac.plist",
       "entitlementsInherit": "assets/entitlements.mac.plist",
       "extendInfo": {
-        "NSMicrophoneUsageDescription": "Rakazo uses the microphone for dictation and voice calls with your bots.",
-        "NSSpeechRecognitionUsageDescription": "Rakazo turns what you say into text for dictation and voice calls with your bots."
+        "NSMicrophoneUsageDescription": "Matcha bot uses the microphone for dictation and voice calls with your bots.",
+        "NSSpeechRecognitionUsageDescription": "Matcha bot turns what you say into text for dictation and voice calls with your bots."
       },
       "extraResources": [
         {
@@ -174,9 +174,10 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "elie222",
-        "repo": "rakazo"
+        "owner": "cervanteso-cell",
+        "repo": "matchabot"
       }
-    ]
+    ],
+    "productName": "Matcha bot"
   }
 }

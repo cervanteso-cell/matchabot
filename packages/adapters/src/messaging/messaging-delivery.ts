@@ -84,7 +84,7 @@ export const MESSAGING_DM_OUTBOUND_CAP = 140;
 
 /**
  * How long one send may take, file upload included. Providers that take the abort signal stop
- * there; the vendor clients Rakazo configures (Slack, Sendblue) already give up well before it.
+ * there; the vendor clients Matcha bot configures (Slack, Sendblue) already give up well before it.
  */
 export const MESSAGING_SEND_TIMEOUT_MS = 60_000;
 
@@ -1292,7 +1292,7 @@ export class MessagingDelivery {
         ? this.teamChatReplyText(reply, run, message.externalConversation.provider, ambient)
         : ambient
           ? ""
-          : `${run.bot.name} could not complete that request. Open Rakazo for details.`;
+          : `${run.bot.name} could not complete that request. Open Matcha bot for details.`;
     const recorded = await this.deps.prisma.$transaction(async (tx) => {
       const claimed = await tx.externalMessage.updateMany({
         where: { id: message.id, status: "running" },
@@ -1402,7 +1402,7 @@ export class MessagingDelivery {
       run.status === "completed" ? await loadTeamChatReply(this.deps.prisma, run.id) : undefined;
     const body =
       run.status === "failed"
-        ? `${run.bot.name} could not complete the delegated request. Open Rakazo for details.`
+        ? `${run.bot.name} could not complete the delegated request. Open Matcha bot for details.`
         : this.teamChatReplyText(reply, run, origin.externalConversation.provider, true);
     if (!body) return undefined;
     const lane = {

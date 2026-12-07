@@ -6,8 +6,8 @@ import { t } from "../i18n.js";
 
 /** Managed desktop origin; development keeps its usual web/API ports. */
 export const DEFAULT_LOCAL_WEB_URL = "http://127.0.0.1:45173";
-/** Hosted Rakazo; setup saves it as an `existing` server so it opens like any other. */
-export const RAKAZO_CLOUD_URL = "https://app.rakazo.com";
+/** Hosted Matcha bot; setup saves it as an `existing` server so it opens like any other. */
+export const RAKAZO_CLOUD_URL = "https://matchabot.fr";
 export const PROBE_RESPONSE_LIMIT_BYTES = 64 * 1024;
 
 export { normalizeServerUrl } from "@rakazo/contracts/network-host";
@@ -158,7 +158,7 @@ export function serializeSetup(setup: DesktopSetup, servers: readonly DesktopSet
 }
 
 /**
- * Decides between the setup window and the app window. A first launch opens Rakazo
+ * Decides between the setup window and the app window. A first launch opens Matcha bot
  * Cloud; other servers are a choice made from setup later. An explicit
  * `RAKAZO_WEB_URL` still wins over saved configuration so test and performance
  * harnesses can point the shell anywhere without touching a user's real setup.
@@ -217,7 +217,7 @@ export function servesBundledRenderer(targetUrl: string, managedLocalStack: bool
   }
 }
 
-/** Each Rakazo origin gets its own persistent cookie and storage partition. */
+/** Each Matcha bot origin gets its own persistent cookie and storage partition. */
 export function sessionPartitionForServerUrl(targetUrl: string): string | null {
   try {
     const url = new URL(targetUrl);

@@ -3,14 +3,14 @@ export const VI_MESSAGES: Record<string, string> = {
   "Check for Updates…": "Kiểm tra cập nhật…",
   "Computer Access…": "Quyền truy cập máy tính…",
   "Revoke Local Computer Access": "Thu hồi quyền truy cập máy tính cục bộ",
-  "Change Rakazo Server…": "Đổi máy chủ Rakazo…",
+  "Change Matcha bot Server…": "Đổi máy chủ Matcha bot…",
   "Switch Server": "Chuyển máy chủ",
   "Add Server…": "Thêm máy chủ…",
   "Hide {name}": "Ẩn {name}",
   "Hide Others": "Ẩn ứng dụng khác",
   "Show All": "Hiện tất cả",
   "Quick Ask": "Hỏi nhanh",
-  "Open Rakazo": "Mở Rakazo",
+  "Open Matcha bot": "Mở Matcha bot",
   "1 unread chat": "1 cuộc trò chuyện chưa đọc",
   "{count} unread chats": "{count} cuộc trò chuyện chưa đọc",
   "Quit {name}": "Thoát {name}",
@@ -45,24 +45,24 @@ export const VI_MESSAGES: Record<string, string> = {
   "Checking for Updates…": "Đang kiểm tra cập nhật…",
   "Downloading Update…": "Đang tải bản cập nhật…",
   "Restart to Update…": "Khởi động lại để cập nhật…",
-  "Downloading Rakazo {version}…": "Đang tải Rakazo {version}…",
-  "Rakazo {version} is ready to install.": "Rakazo {version} đã sẵn sàng để cài.",
+  "Downloading Matcha bot {version}…": "Đang tải Matcha bot {version}…",
+  "Matcha bot {version} is ready to install.": "Matcha bot {version} đã sẵn sàng để cài.",
   Restart: "Khởi động lại",
   Later: "Để sau",
   "Could not install the update.": "Không cài được bản cập nhật.",
   "Could not check for updates.": "Không kiểm tra được cập nhật.",
-  "Rakazo is up to date.": "Rakazo đang là bản mới nhất.",
+  "Matcha bot is up to date.": "Matcha bot đang là bản mới nhất.",
   "Version {version}": "Phiên bản {version}",
   "Automatic updates are turned off for this install.": "Bản cài này đã tắt tự động cập nhật.",
   "Automatic updates only run in an installed build.":
     "Tự động cập nhật chỉ chạy ở bản đã cài đặt.",
   "No desktop releases are published for this build yet.":
     "Chưa có bản phát hành desktop nào cho bản build này.",
-  "Move Rakazo to Applications to install updates.":
-    "Chuyển Rakazo vào thư mục Applications để cài cập nhật.",
+  "Move Matcha bot to Applications to install updates.":
+    "Chuyển Matcha bot vào thư mục Applications để cài cập nhật.",
   "Free up disk space to install updates.": "Giải phóng dung lượng ổ đĩa để cài cập nhật.",
-  "This update could not be verified. Reinstall Rakazo from a trusted download.":
-    "Không xác minh được bản cập nhật này. Hãy cài lại Rakazo từ nguồn tải tin cậy.",
+  "This update could not be verified. Reinstall Matcha bot from a trusted download.":
+    "Không xác minh được bản cập nhật này. Hãy cài lại Matcha bot từ nguồn tải tin cậy.",
   "The update could not be completed. Try again later.":
     "Không hoàn tất được bản cập nhật. Thử lại sau.",
   "Could not reach the update server.": "Không kết nối được máy chủ cập nhật.",
@@ -81,13 +81,13 @@ export const VI_MESSAGES: Record<string, string> = {
     "Đang có một lượt đăng nhập. Huỷ lượt đó rồi thử lại.",
   "Could not open browser sign-in. Close other sign-in attempts and retry.":
     "Không mở được đăng nhập qua trình duyệt. Đóng các lượt đăng nhập khác rồi thử lại.",
-  "Sign-in callback rejected. Return to Rakazo to retry.":
-    "Phản hồi đăng nhập bị từ chối. Quay lại Rakazo để thử lại.",
-  "You can close this tab and return to Rakazo.": "Bạn có thể đóng tab này và quay lại Rakazo.",
-  "Set up Rakazo": "Thiết lập Rakazo",
-  "Quit Rakazo": "Thoát Rakazo",
-  "Welcome to Rakazo": "Chào mừng đến với Rakazo",
-  "Choose where Rakazo runs.": "Chọn nơi chạy Rakazo.",
+  "Sign-in callback rejected. Return to Matcha bot to retry.":
+    "Phản hồi đăng nhập bị từ chối. Quay lại Matcha bot để thử lại.",
+  "You can close this tab and return to Matcha bot.": "Bạn có thể đóng tab này và quay lại Matcha bot.",
+  "Set up Matcha bot": "Thiết lập Matcha bot",
+  "Quit Matcha bot": "Thoát Matcha bot",
+  "Welcome to Matcha bot": "Chào mừng đến với Matcha bot",
+  "Choose where Matcha bot runs.": "Chọn nơi chạy Matcha bot.",
   Instance: "Máy chủ",
   "This computer": "Máy tính này",
   "Existing instance": "Máy chủ có sẵn",
@@ -100,15 +100,15 @@ export const VI_MESSAGES: Record<string, string> = {
   Continue: "Tiếp tục",
   Retry: "Thử lại",
   "Getting ready…": "Đang chuẩn bị…",
-  "Downloading Rakazo…": "Đang tải Rakazo…",
-  "Starting Rakazo…": "Đang khởi động Rakazo…",
+  "Downloading Matcha bot…": "Đang tải Matcha bot…",
+  "Starting Matcha bot…": "Đang khởi động Matcha bot…",
   "Almost ready…": "Sắp xong…",
-  "Rakazo is ready.": "Rakazo đã sẵn sàng.",
+  "Matcha bot is ready.": "Matcha bot đã sẵn sàng.",
   "{size} downloaded": "Đã tải {size}",
   "{done} of {total}": "{done} / {total}",
   "Connecting…": "Đang kết nối…",
   "Checking…": "Đang kiểm tra…",
-  "Rakazo answered at {url}.": "Rakazo đã phản hồi tại {url}.",
+  "Matcha bot answered at {url}.": "Matcha bot đã phản hồi tại {url}.",
   "Enter a server address first.": "Nhập địa chỉ máy chủ trước.",
   "Could not save that address.": "Không lưu được địa chỉ đó.",
   "Could not save that address. Try again.": "Không lưu được địa chỉ đó. Thử lại.",
@@ -117,17 +117,17 @@ export const VI_MESSAGES: Record<string, string> = {
   "Could not run the connection check. Try again.":
     "Không chạy được bước kiểm tra kết nối. Thử lại.",
   "Setup bridge unavailable.": "Cầu nối thiết lập không khả dụng.",
-  "Setup could not start. Quit Rakazo and try again.":
-    "Không bắt đầu được thiết lập. Thoát Rakazo rồi thử lại.",
+  "Setup could not start. Quit Matcha bot and try again.":
+    "Không bắt đầu được thiết lập. Thoát Matcha bot rồi thử lại.",
   "Enter a server address.": "Nhập địa chỉ máy chủ.",
   "Enter a valid http:// or https:// address.": "Nhập địa chỉ http:// hoặc https:// hợp lệ.",
   "Enter a valid server address. Public servers require HTTPS; a new local instance must use localhost.":
     "Nhập địa chỉ máy chủ hợp lệ. Máy chủ công khai phải dùng HTTPS; máy chủ cục bộ mới phải dùng localhost.",
   "Invalid custom headers": "Header tuỳ chỉnh không hợp lệ",
-  "That address redirects elsewhere. Enter the final Rakazo server address.":
-    "Địa chỉ đó chuyển hướng sang nơi khác. Nhập địa chỉ máy chủ Rakazo cuối cùng.",
-  "That address did not respond like a Rakazo server.":
-    "Địa chỉ đó không phản hồi như một máy chủ Rakazo.",
+  "That address redirects elsewhere. Enter the final Matcha bot server address.":
+    "Địa chỉ đó chuyển hướng sang nơi khác. Nhập địa chỉ máy chủ Matcha bot cuối cùng.",
+  "That address did not respond like a Matcha bot server.":
+    "Địa chỉ đó không phản hồi như một máy chủ Matcha bot.",
   "The server answered with HTTP {status}.": "Máy chủ trả về HTTP {status}.",
   "Timed out reaching that address.": "Hết thời gian chờ khi kết nối tới địa chỉ đó.",
   "Nothing is listening at that address yet.": "Chưa có dịch vụ nào chạy ở địa chỉ đó.",
@@ -152,8 +152,8 @@ export const VI_MESSAGES: Record<string, string> = {
     "Không lưu được thiết lập. Máy chủ trước đó đã được khôi phục.",
   "Connected, but could not save setup for the next launch. Try Continue again.":
     "Đã kết nối, nhưng không lưu được thiết lập cho lần mở sau. Bấm Tiếp tục lần nữa.",
-  "The app-managed Rakazo services are not ready. Retry setup.":
-    "Các dịch vụ Rakazo do ứng dụng quản lý chưa sẵn sàng. Thử thiết lập lại.",
+  "The app-managed Matcha bot services are not ready. Retry setup.":
+    "Các dịch vụ Matcha bot do ứng dụng quản lý chưa sẵn sàng. Thử thiết lập lại.",
   "Docker is installed, but Docker Compose is missing. Install Docker Desktop or the docker-compose-plugin.":
     "Đã cài Docker nhưng thiếu Docker Compose. Hãy cài Docker Desktop hoặc docker-compose-plugin.",
   "Could not check Docker Compose. Check the output below, then retry.":
@@ -174,10 +174,10 @@ export const VI_MESSAGES: Record<string, string> = {
     "Docker không phản hồi. Khởi động Docker rồi thử lại.",
   "Docker Compose is missing. Install Docker Desktop or the docker-compose-plugin, then retry.":
     "Thiếu Docker Compose. Cài Docker Desktop hoặc docker-compose-plugin rồi thử lại.",
-  "Downloading Rakazo images failed. Check the output below, then retry.":
-    "Tải image Rakazo thất bại. Xem kết quả bên dưới rồi thử lại.",
-  "Rakazo services did not start. Check the output below, then retry.":
-    "Các dịch vụ Rakazo không khởi động. Xem kết quả bên dưới rồi thử lại.",
+  "Downloading Matcha bot images failed. Check the output below, then retry.":
+    "Tải image Matcha bot thất bại. Xem kết quả bên dưới rồi thử lại.",
+  "Matcha bot services did not start. Check the output below, then retry.":
+    "Các dịch vụ Matcha bot không khởi động. Xem kết quả bên dưới rồi thử lại.",
   "The stack started but the web app did not answer. Retry, and check the output below.":
     "Hệ thống đã khởi động nhưng ứng dụng web không phản hồi. Thử lại và xem kết quả bên dưới.",
   "Could not prepare the local stack. Retry.": "Không chuẩn bị được máy chủ cục bộ. Thử lại.",
@@ -200,15 +200,15 @@ export const VI_MESSAGES: Record<string, string> = {
   "Chat Details": "Chi tiết hội thoại",
   Help: "Trợ giúp",
   "Keyboard Shortcuts": "Phím tắt",
-  "Downloading Rakazo failed. Check the internet connection, then retry.":
-    "Tải Rakazo thất bại. Kiểm tra kết nối Internet rồi thử lại.",
+  "Downloading Matcha bot failed. Check the internet connection, then retry.":
+    "Tải Matcha bot thất bại. Kiểm tra kết nối Internet rồi thử lại.",
   "Could not move your data from Docker. Check the output below, then retry.":
     "Không chuyển được dữ liệu của bạn khỏi Docker. Xem kết quả bên dưới rồi thử lại.",
   "The computer runtime already running is too old. Update or quit it, then retry.":
     "Môi trường chạy máy tính hiện tại đã quá cũ. Cập nhật hoặc tắt nó rồi thử lại.",
-  "Your Rakazo data is in a different computer runtime. Quit the one running, then retry.":
-    "Dữ liệu Rakazo của bạn nằm ở môi trường chạy khác. Tắt môi trường đang chạy rồi thử lại.",
-  "Run Rakazo without Docker?": "Chạy Rakazo không cần Docker?",
+  "Your Matcha bot data is in a different computer runtime. Quit the one running, then retry.":
+    "Dữ liệu Matcha bot của bạn nằm ở môi trường chạy khác. Tắt môi trường đang chạy rồi thử lại.",
+  "Run Matcha bot without Docker?": "Chạy Matcha bot không cần Docker?",
   "Your bots and data move over. Docker is stopped, not removed.":
     "Trợ lý và dữ liệu của bạn sẽ được chuyển sang. Docker chỉ bị dừng, không bị gỡ.",
   Move: "Chuyển",
@@ -217,11 +217,11 @@ export const VI_MESSAGES: Record<string, string> = {
   "Your data stays on this computer.": "Dữ liệu của bạn nằm trên máy tính này.",
   "Connect to a server you or your team already run.":
     "Kết nối tới máy chủ mà bạn hoặc nhóm bạn đang chạy.",
-  "Rakazo needs Docker Desktop to run on this computer.":
-    "Rakazo cần Docker Desktop để chạy trên máy tính này.",
-  "Rakazo needs Docker to run on this computer.": "Rakazo cần Docker để chạy trên máy tính này.",
-  "Docker Desktop is a free app that runs Rakazo in the background. Install it and open it once.":
-    "Docker Desktop là ứng dụng miễn phí chạy Rakazo ở chế độ nền. Hãy cài và mở nó một lần.",
+  "Matcha bot needs Docker Desktop to run on this computer.":
+    "Matcha bot cần Docker Desktop để chạy trên máy tính này.",
+  "Matcha bot needs Docker to run on this computer.": "Matcha bot cần Docker để chạy trên máy tính này.",
+  "Docker Desktop is a free app that runs Matcha bot in the background. Install it and open it once.":
+    "Docker Desktop là ứng dụng miễn phí chạy Matcha bot ở chế độ nền. Hãy cài và mở nó một lần.",
   "Install Docker Engine and start it.": "Cài Docker Engine và khởi động nó.",
   "Download Docker Desktop": "Tải Docker Desktop",
   "Install Docker": "Cài Docker",
@@ -230,18 +230,18 @@ export const VI_MESSAGES: Record<string, string> = {
   "Starting {app}…": "Đang khởi động {app}…",
   "Docker is installed but not running. Start the Docker service to continue.":
     "Đã cài Docker nhưng chưa chạy. Khởi động dịch vụ Docker để tiếp tục.",
-  "Rakazo stopped unexpectedly.": "Rakazo đã dừng đột ngột.",
+  "Matcha bot stopped unexpectedly.": "Matcha bot đã dừng đột ngột.",
   Reload: "Tải lại",
   "Mac app control": "Điều khiển ứng dụng Mac",
   "Set up Mac app control": "Thiết lập điều khiển ứng dụng Mac",
-  "Commands already work. To use apps, allow Accessibility and Screen Recording for Rakazo in System Settings, then restart Rakazo.":
-    "Các lệnh đã dùng được. Để dùng ứng dụng, hãy cấp quyền Trợ năng và Ghi màn hình cho Rakazo trong Cài đặt hệ thống, rồi khởi động lại Rakazo.",
+  "Commands already work. To use apps, allow Accessibility and Screen Recording for Matcha bot in System Settings, then restart Matcha bot.":
+    "Các lệnh đã dùng được. Để dùng ứng dụng, hãy cấp quyền Trợ năng và Ghi màn hình cho Matcha bot trong Cài đặt hệ thống, rồi khởi động lại Matcha bot.",
   "Open System Settings": "Mở Cài đặt hệ thống",
-  "Restart Rakazo": "Khởi động lại Rakazo",
+  "Restart Matcha bot": "Khởi động lại Matcha bot",
   "Not Now": "Để sau",
-  "Restart Rakazo to finish setup": "Khởi động lại Rakazo để hoàn tất thiết lập",
+  "Restart Matcha bot to finish setup": "Khởi động lại Matcha bot để hoàn tất thiết lập",
   "Keep on Top": "Luôn ở trên cùng",
-  "Open in Rakazo": "Mở trong Rakazo",
+  "Open in Matcha bot": "Mở trong Matcha bot",
   "Uninstall…": "Gỡ cài đặt…",
   "Uninstall {name}?": "Gỡ cài đặt {name}?",
   Uninstall: "Gỡ cài đặt",
