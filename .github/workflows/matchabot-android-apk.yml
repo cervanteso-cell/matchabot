@@ -51,11 +51,27 @@ jobs:
           EXPO_PUBLIC_API_URL: https://matchabot.fr
         run: pnpm exec expo prebuild --platform android --no-install --clean
 
+      - name: Configure the release signing key
+        if: env.ANDROID_KEYSTORE_BASE64 != ''
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          set -euo pipefail
+          # Le keystore reste hors du depot : il arrive encode en secret et ne vit que le build.
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/matchabot-release.jks"
+          python3 scripts/android/set-release-signing.py "$RUNNER_TEMP/matchabot-release.jks"
+
       - name: Build the release APK
         working-directory: apps/mobile/android
         env:
           EXPO_PUBLIC_API_URL: https://matchabot.fr
           GRADLE_OPTS: -Dorg.gradle.jvmargs=-Xmx4g
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a --no-daemon
 
       - name: Collect and check the APK
