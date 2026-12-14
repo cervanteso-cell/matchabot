@@ -672,7 +672,7 @@ export class RemoteDiskAgentHomeStore extends LocalAgentHomeStore {
 
   /**
    * Retries revoking any stale mount tokens left on computers without a guest after transient
-   * errors, then deletes orphaned Rakazo-owned remote disks past grace age.
+   * errors, then deletes orphaned Matcha bot-owned remote disks past grace age.
    */
   async sweep(
     now = Date.now(),

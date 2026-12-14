@@ -4,7 +4,7 @@ export const ID_MESSAGES: Record<string, string> = {
   "Check for Updates…": "Periksa Pembaruan…",
   "Computer Access…": "Akses Komputer…",
   "Revoke Local Computer Access": "Cabut Akses Komputer Lokal",
-  "Change Rakazo Server…": "Ubah Server Rakazo…",
+  "Change Matcha bot Server…": "Ubah Server Matcha bot…",
   "Switch Server": "Ganti Server",
   "Open Server in New Window": "Buka server di jendela baru",
   "Add Server…": "Tambah Server…",
@@ -12,7 +12,7 @@ export const ID_MESSAGES: Record<string, string> = {
   "Hide Others": "Sembunyikan Lainnya",
   "Show All": "Tampilkan Semua",
   "Quick Ask": "Tanya Cepat",
-  "Open Rakazo": "Buka Rakazo",
+  "Open Matcha bot": "Buka Matcha bot",
   "Recent Bots": "Bot Terbaru",
   "{name}, unread": "{name}, belum dibaca",
   "1 unread chat": "1 obrolan belum dibaca",
@@ -51,13 +51,13 @@ export const ID_MESSAGES: Record<string, string> = {
   "Checking for Updates…": "Memeriksa Pembaruan…",
   "Downloading Update…": "Mengunduh Pembaruan…",
   "Restart to Update…": "Mulai Ulang untuk Memperbarui…",
-  "Downloading Rakazo {version}…": "Mengunduh Rakazo {version}…",
-  "Rakazo {version} is ready to install.": "Rakazo {version} siap dipasang.",
+  "Downloading Matcha bot {version}…": "Mengunduh Matcha bot {version}…",
+  "Matcha bot {version} is ready to install.": "Matcha bot {version} siap dipasang.",
   Restart: "Mulai ulang",
   Later: "Nanti",
   "Could not install the update.": "Tidak dapat memasang pembaruan.",
   "Could not check for updates.": "Tidak dapat memeriksa pembaruan.",
-  "Rakazo is up to date.": "Rakazo sudah versi terbaru.",
+  "Matcha bot is up to date.": "Matcha bot sudah versi terbaru.",
   "Version {version}": "Versi {version}",
   "Automatic updates are turned off for this install.":
     "Pembaruan otomatis dimatikan untuk pemasangan ini.",
@@ -65,11 +65,11 @@ export const ID_MESSAGES: Record<string, string> = {
     "Pembaruan otomatis hanya berjalan pada versi terpasang.",
   "No desktop releases are published for this build yet.":
     "Belum ada rilis desktop yang diterbitkan untuk build ini.",
-  "Move Rakazo to Applications to install updates.":
-    "Pindahkan Rakazo ke Applications untuk memasang pembaruan.",
+  "Move Matcha bot to Applications to install updates.":
+    "Pindahkan Matcha bot ke Applications untuk memasang pembaruan.",
   "Free up disk space to install updates.": "Kosongkan ruang penyimpanan untuk memasang pembaruan.",
-  "This update could not be verified. Reinstall Rakazo from a trusted download.":
-    "Pembaruan ini tidak dapat diverifikasi. Pasang ulang Rakazo dari unduhan tepercaya.",
+  "This update could not be verified. Reinstall Matcha bot from a trusted download.":
+    "Pembaruan ini tidak dapat diverifikasi. Pasang ulang Matcha bot dari unduhan tepercaya.",
   "The update could not be completed. Try again later.":
     "Pembaruan tidak dapat diselesaikan. Coba lagi nanti.",
   "Could not reach the update server.": "Tidak dapat menjangkau server pembaruan.",
@@ -94,16 +94,16 @@ export const ID_MESSAGES: Record<string, string> = {
     "Upaya masuk sudah berlangsung. Batalkan lalu coba lagi.",
   "Could not open browser sign-in. Close other sign-in attempts and retry.":
     "Tidak dapat membuka masuk lewat browser. Tutup upaya masuk lainnya lalu coba lagi.",
-  "Sign-in callback rejected. Return to Rakazo to retry.":
-    "Callback masuk ditolak. Kembali ke Rakazo untuk mencoba lagi.",
-  "You can close this tab and return to Rakazo.":
-    "Anda dapat menutup tab ini dan kembali ke Rakazo.",
+  "Sign-in callback rejected. Return to Matcha bot to retry.":
+    "Callback masuk ditolak. Kembali ke Matcha bot untuk mencoba lagi.",
+  "You can close this tab and return to Matcha bot.":
+    "Anda dapat menutup tab ini dan kembali ke Matcha bot.",
 
   // Setup window
-  "Set up Rakazo": "Siapkan Rakazo",
-  "Quit Rakazo": "Keluar dari Rakazo",
-  "Welcome to Rakazo": "Selamat datang di Rakazo",
-  "Choose where Rakazo runs.": "Pilih tempat Rakazo berjalan.",
+  "Set up Matcha bot": "Siapkan Matcha bot",
+  "Quit Matcha bot": "Keluar dari Matcha bot",
+  "Welcome to Matcha bot": "Selamat datang di Matcha bot",
+  "Choose where Matcha bot runs.": "Pilih tempat Matcha bot berjalan.",
   Instance: "Instans",
   "This computer": "Komputer ini",
   "Existing instance": "Instans yang sudah ada",
@@ -116,15 +116,15 @@ export const ID_MESSAGES: Record<string, string> = {
   Continue: "Lanjutkan",
   Retry: "Coba lagi",
   "Getting ready…": "Menyiapkan…",
-  "Downloading Rakazo…": "Mengunduh Rakazo…",
-  "Starting Rakazo…": "Memulai Rakazo…",
+  "Downloading Matcha bot…": "Mengunduh Matcha bot…",
+  "Starting Matcha bot…": "Memulai Matcha bot…",
   "Almost ready…": "Hampir siap…",
-  "Rakazo is ready.": "Rakazo siap digunakan.",
+  "Matcha bot is ready.": "Matcha bot siap digunakan.",
   "{size} downloaded": "{size} diunduh",
   "{done} of {total}": "{done} dari {total}",
   "Connecting…": "Menghubungkan…",
   "Checking…": "Memeriksa…",
-  "Rakazo answered at {url}.": "Rakazo merespons di {url}.",
+  "Matcha bot answered at {url}.": "Matcha bot merespons di {url}.",
   "Enter a server address first.": "Masukkan alamat server terlebih dahulu.",
   "Could not save that address.": "Tidak dapat menyimpan alamat tersebut.",
   "Could not save that address. Try again.": "Tidak dapat menyimpan alamat tersebut. Coba lagi.",
@@ -133,8 +133,8 @@ export const ID_MESSAGES: Record<string, string> = {
   "Could not run the connection check. Try again.":
     "Tidak dapat menjalankan pemeriksaan koneksi. Coba lagi.",
   "Setup bridge unavailable.": "Bridge penyiapan tidak tersedia.",
-  "Setup could not start. Quit Rakazo and try again.":
-    "Penyiapan tidak dapat dimulai. Keluar dari Rakazo lalu coba lagi.",
+  "Setup could not start. Quit Matcha bot and try again.":
+    "Penyiapan tidak dapat dimulai. Keluar dari Matcha bot lalu coba lagi.",
 
   // Connecting to a server
   "Enter a server address.": "Masukkan alamat server.",
@@ -142,10 +142,10 @@ export const ID_MESSAGES: Record<string, string> = {
   "Enter a valid server address. Public servers require HTTPS; a new local instance must use localhost.":
     "Masukkan alamat server yang valid. Server publik memerlukan HTTPS; instans lokal baru harus menggunakan localhost.",
   "Invalid custom headers": "Header kustom tidak valid",
-  "That address redirects elsewhere. Enter the final Rakazo server address.":
-    "Alamat tersebut dialihkan ke tempat lain. Masukkan alamat akhir server Rakazo.",
-  "That address did not respond like a Rakazo server.":
-    "Alamat tersebut tidak merespons seperti server Rakazo.",
+  "That address redirects elsewhere. Enter the final Matcha bot server address.":
+    "Alamat tersebut dialihkan ke tempat lain. Masukkan alamat akhir server Matcha bot.",
+  "That address did not respond like a Matcha bot server.":
+    "Alamat tersebut tidak merespons seperti server Matcha bot.",
   "The server answered with HTTP {status}.": "Server merespons dengan HTTP {status}.",
   "Timed out reaching that address.": "Waktu habis saat menjangkau alamat tersebut.",
   "Nothing is listening at that address yet.": "Belum ada layanan yang aktif di alamat tersebut.",
@@ -170,8 +170,8 @@ export const ID_MESSAGES: Record<string, string> = {
     "Tidak dapat menyimpan penyiapan. Instans sebelumnya dipulihkan.",
   "Connected, but could not save setup for the next launch. Try Continue again.":
     "Terhubung, tetapi tidak dapat menyimpan penyiapan untuk peluncuran berikutnya. Coba klik Lanjutkan lagi.",
-  "The app-managed Rakazo services are not ready. Retry setup.":
-    "Layanan Rakazo yang dikelola aplikasi belum siap. Coba ulangi penyiapan.",
+  "The app-managed Matcha bot services are not ready. Retry setup.":
+    "Layanan Matcha bot yang dikelola aplikasi belum siap. Coba ulangi penyiapan.",
 
   // Docker
   "Docker is installed, but Docker Compose is missing. Install Docker Desktop or the docker-compose-plugin.":
@@ -194,10 +194,10 @@ export const ID_MESSAGES: Record<string, string> = {
     "Docker berhenti merespons. Jalankan Docker, lalu coba lagi.",
   "Docker Compose is missing. Install Docker Desktop or the docker-compose-plugin, then retry.":
     "Docker Compose tidak ditemukan. Pasang Docker Desktop atau docker-compose-plugin, lalu coba lagi.",
-  "Downloading Rakazo images failed. Check the output below, then retry.":
-    "Gagal mengunduh image Rakazo. Periksa output di bawah, lalu coba lagi.",
-  "Rakazo services did not start. Check the output below, then retry.":
-    "Layanan Rakazo tidak dapat dimulai. Periksa output di bawah, lalu coba lagi.",
+  "Downloading Matcha bot images failed. Check the output below, then retry.":
+    "Gagal mengunduh image Matcha bot. Periksa output di bawah, lalu coba lagi.",
+  "Matcha bot services did not start. Check the output below, then retry.":
+    "Layanan Matcha bot tidak dapat dimulai. Periksa output di bawah, lalu coba lagi.",
   "The stack started but the web app did not answer. Retry, and check the output below.":
     "Stack sudah dimulai tetapi aplikasi web tidak merespons. Coba lagi dan periksa output di bawah.",
   "Check that the desktop stack’s .env file is readable and no larger than 4 MiB, then retry.":
@@ -222,15 +222,15 @@ export const ID_MESSAGES: Record<string, string> = {
   "Chat Details": "Detail Obrolan",
   Help: "Bantuan",
   "Keyboard Shortcuts": "Pintasan Keyboard",
-  "Downloading Rakazo failed. Check the internet connection, then retry.":
-    "Gagal mengunduh Rakazo. Periksa koneksi internet, lalu coba lagi.",
+  "Downloading Matcha bot failed. Check the internet connection, then retry.":
+    "Gagal mengunduh Matcha bot. Periksa koneksi internet, lalu coba lagi.",
   "Could not move your data from Docker. Check the output below, then retry.":
     "Tidak dapat memindahkan data Anda dari Docker. Periksa output di bawah, lalu coba lagi.",
   "The computer runtime already running is too old. Update or quit it, then retry.":
     "Runtime komputer yang sedang berjalan terlalu lama. Perbarui atau tutup, lalu coba lagi.",
-  "Your Rakazo data is in a different computer runtime. Quit the one running, then retry.":
-    "Data Rakazo Anda berada di runtime komputer lain. Tutup yang sedang berjalan, lalu coba lagi.",
-  "Run Rakazo without Docker?": "Jalankan Rakazo tanpa Docker?",
+  "Your Matcha bot data is in a different computer runtime. Quit the one running, then retry.":
+    "Data Matcha bot Anda berada di runtime komputer lain. Tutup yang sedang berjalan, lalu coba lagi.",
+  "Run Matcha bot without Docker?": "Jalankan Matcha bot tanpa Docker?",
   "Your bots and data move over. Docker is stopped, not removed.":
     "Bot dan data Anda akan dipindahkan. Docker dihentikan, bukan dihapus.",
   Move: "Pindahkan",
@@ -239,12 +239,12 @@ export const ID_MESSAGES: Record<string, string> = {
   "Your data stays on this computer.": "Data Anda tetap berada di komputer ini.",
   "Connect to a server you or your team already run.":
     "Hubungkan ke server yang sudah dijalankan oleh Anda atau tim Anda.",
-  "Rakazo needs Docker Desktop to run on this computer.":
-    "Rakazo memerlukan Docker Desktop untuk berjalan di komputer ini.",
-  "Rakazo needs Docker to run on this computer.":
-    "Rakazo memerlukan Docker untuk berjalan di komputer ini.",
-  "Docker Desktop is a free app that runs Rakazo in the background. Install it and open it once.":
-    "Docker Desktop adalah aplikasi gratis yang menjalankan Rakazo di latar belakang. Pasang lalu buka sekali.",
+  "Matcha bot needs Docker Desktop to run on this computer.":
+    "Matcha bot memerlukan Docker Desktop untuk berjalan di komputer ini.",
+  "Matcha bot needs Docker to run on this computer.":
+    "Matcha bot memerlukan Docker untuk berjalan di komputer ini.",
+  "Docker Desktop is a free app that runs Matcha bot in the background. Install it and open it once.":
+    "Docker Desktop adalah aplikasi gratis yang menjalankan Matcha bot di latar belakang. Pasang lalu buka sekali.",
   "Install Docker Engine and start it.": "Pasang Docker Engine lalu jalankan.",
   "Download Docker Desktop": "Unduh Docker Desktop",
   "Install Docker": "Pasang Docker",
@@ -253,19 +253,19 @@ export const ID_MESSAGES: Record<string, string> = {
   "Starting {app}…": "Memulai {app}…",
   "Docker is installed but not running. Start the Docker service to continue.":
     "Docker sudah terpasang tetapi tidak berjalan. Jalankan layanan Docker untuk melanjutkan.",
-  "Rakazo stopped unexpectedly.": "Rakazo berhenti secara tidak terduga.",
+  "Matcha bot stopped unexpectedly.": "Matcha bot berhenti secara tidak terduga.",
   Reload: "Muat ulang",
   "Mac app control": "Kontrol aplikasi Mac",
   "Set up Mac app control": "Siapkan kontrol aplikasi Mac",
-  "Commands already work. To use apps, allow Accessibility and Screen Recording for Rakazo in System Settings, then restart Rakazo.":
-    "Perintah sudah berfungsi. Untuk menggunakan aplikasi, izinkan Aksesibilitas dan Perekaman Layar untuk Rakazo di Pengaturan Sistem, lalu mulai ulang Rakazo.",
+  "Commands already work. To use apps, allow Accessibility and Screen Recording for Matcha bot in System Settings, then restart Matcha bot.":
+    "Perintah sudah berfungsi. Untuk menggunakan aplikasi, izinkan Aksesibilitas dan Perekaman Layar untuk Matcha bot di Pengaturan Sistem, lalu mulai ulang Matcha bot.",
   "Open System Settings": "Buka Pengaturan Sistem",
-  "Restart Rakazo": "Mulai Ulang Rakazo",
+  "Restart Matcha bot": "Mulai Ulang Matcha bot",
   "Not Now": "Nanti Saja",
-  "Restart Rakazo to finish setup": "Mulai ulang Rakazo untuk menyelesaikan penyiapan",
+  "Restart Matcha bot to finish setup": "Mulai ulang Matcha bot untuk menyelesaikan penyiapan",
   // Page apps
   "Keep on Top": "Tetap di Atas",
-  "Open in Rakazo": "Buka di Rakazo",
+  "Open in Matcha bot": "Buka di Matcha bot",
   "Uninstall…": "Copot Pemasangan…",
   "Uninstall {name}?": "Copot pemasangan {name}?",
   Uninstall: "Copot Pemasangan",

@@ -472,7 +472,7 @@ export class Dictation {
       transcript: hold ? prefix : "",
       permissionDenied: true,
       error: desktopBridge()?.speech
-        ? t`Allow Rakazo to use Speech Recognition and the microphone in System Settings.`
+        ? t`Allow Matcha bot to use Speech Recognition and the microphone in System Settings.`
         : t`Allow microphone access in your device or browser settings.`,
     });
     if (!hold && prefix) onFinal?.(prefix);

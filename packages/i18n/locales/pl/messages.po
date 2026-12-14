@@ -1188,8 +1188,8 @@ msgid "A shared task list and kanban board your bots can work on"
 msgstr "Wspólna lista zadań i tablica kanban, nad którymi mogą pracować Twoje boty"
 
 #: apps/mobile/app/paywall.tsx
-msgid "A subscription is required to use Rakazo."
-msgstr "Do korzystania z Rakazo wymagana jest subskrypcja."
+msgid "A subscription is required to use Matcha bot."
+msgstr "Do korzystania z Matcha bot wymagana jest subskrypcja."
 
 #: apps/mobile/app/(settings)/labs.tsx
 #: apps/web/src/pages/settings/LabsSettingsPanel.tsx
@@ -1713,8 +1713,8 @@ msgid "AI included"
 msgstr "AI w cenie"
 
 #: apps/web/src/pages/onboarding/use-onboarding-model.ts
-msgid "AI included with Rakazo"
-msgstr "AI w cenie Rakazo"
+msgid "AI included with Matcha bot"
+msgstr "AI w cenie Matcha bot"
 
 #: apps/mobile/app/(settings)/ai-data-sharing.tsx
 msgid "AI models"
@@ -1859,8 +1859,8 @@ msgid "Allow phones to connect"
 msgstr "Zezwalaj na połączenia z telefonów"
 
 #: apps/web/src/lib/calls/dictation.ts
-msgid "Allow Rakazo to use Speech Recognition and the microphone in System Settings."
-msgstr "Zezwól Rakazo na rozpoznawanie mowy i dostęp do mikrofonu w Ustawieniach systemowych."
+msgid "Allow Matcha bot to use Speech Recognition and the microphone in System Settings."
+msgstr "Zezwól Matcha bot na rozpoznawanie mowy i dostęp do mikrofonu w Ustawieniach systemowych."
 
 #: apps/mobile/lib/calls/call-session.ts
 #: apps/mobile/lib/composer/composer-dictation.ts
@@ -3478,16 +3478,16 @@ msgstr "Wybierz folder"
 
 #: apps/web/src/components/billing/CreditChoice.tsx
 #: apps/web/src/components/billing/SubscriptionGate.tsx
-msgid "Choose how to use Rakazo"
-msgstr "Wybierz sposób korzystania z Rakazo"
+msgid "Choose how to use Matcha bot"
+msgstr "Wybierz sposób korzystania z Matcha bot"
 
 #: apps/web/src/components/computers/PhonePairingSettings.tsx
 msgid "Choose Same network to pair a phone on trusted Wi-Fi over plain HTTP."
 msgstr "Wybierz Ta sama sieć, aby sparować telefon w zaufanej sieci Wi-Fi przez zwykłe HTTP."
 
 #: apps/mobile/lib/api/client-update.ts
-msgid "Choose where you installed Rakazo."
-msgstr "Wybierz, skąd zainstalowano Rakazo."
+msgid "Choose where you installed Matcha bot."
+msgstr "Wybierz, skąd zainstalowano Matcha bot."
 
 #: apps/web/src/pages/shell/bots/agent-import.tsx
 msgid "Choose your {home} folder, or a backup of it."
@@ -4072,8 +4072,8 @@ msgstr "Połącz swoje AI"
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/run-error.ts
-msgid "Connect your own API key in Models or choose Rakazo credits in Billing."
-msgstr "Połącz własny klucz API w Modelach lub wybierz środki Rakazo w Rozliczeniach."
+msgid "Connect your own API key in Models or choose Matcha bot credits in Billing."
+msgstr "Połącz własny klucz API w Modelach lub wybierz środki Matcha bot w Rozliczeniach."
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/plugin-catalog.ts
@@ -7338,8 +7338,8 @@ msgid "Ends in {reset}"
 msgstr "Kończy się za {reset}"
 
 #: apps/web/src/pages/shell/composer/github-star-prompt.tsx
-msgid "Enjoying Rakazo?"
-msgstr "Podoba Ci się Rakazo?"
+msgid "Enjoying Matcha bot?"
+msgstr "Podoba Ci się Matcha bot?"
 
 #: packages/i18n/src/user-error.ts
 msgid "Enter a password"
@@ -8345,8 +8345,8 @@ msgstr "Jak zaktualizować"
 
 #: apps/mobile/app/(settings)/signup-survey.tsx
 #: apps/web/src/components/account/SignupSurvey.tsx
-msgid "How will you use Rakazo?"
-msgstr "Jak będziesz korzystać z Rakazo?"
+msgid "How will you use Matcha bot?"
+msgstr "Jak będziesz korzystać z Matcha bot?"
 
 #: apps/mobile/components/models/compatible-endpoint-form.tsx
 msgid "http://127.0.0.1:8000/v1"
@@ -8515,8 +8515,8 @@ msgid "In use"
 msgstr "W użyciu"
 
 #: apps/mobile/app/(settings)/model-connection.tsx
-msgid "In your browser, sign in and paste this code when asked. Then return to Rakazo."
-msgstr "W przeglądarce zaloguj się i wklej ten kod, gdy pojawi się prośba. Następnie wróć do Rakazo."
+msgid "In your browser, sign in and paste this code when asked. Then return to Matcha bot."
+msgstr "W przeglądarce zaloguj się i wklej ten kod, gdy pojawi się prośba. Następnie wróć do Matcha bot."
 
 #: apps/web/src/pages/settings/BillingSettingsPanel.tsx
 msgid "Inactive"
@@ -10753,8 +10753,8 @@ msgid "Not in {organizationName}. They'll only see this Space."
 msgstr "Spoza {organizationName}. Ta osoba zobaczy tylko tę przestrzeń."
 
 #: apps/web/src/pages/shell/bots/import-status.ts
-msgid "Not in Rakazo's catalog"
-msgstr "Poza katalogiem Rakazo"
+msgid "Not in Matcha bot's catalog"
+msgstr "Poza katalogiem Matcha bot"
 
 #: apps/mobile/app/(settings)/integrations.tsx
 #: apps/web/src/pages/plugins/plugin-browse.tsx
@@ -10782,13 +10782,13 @@ msgid "Not on an HTTPS site"
 msgstr "Nie na witrynie HTTPS"
 
 #: apps/web/src/pages/plugins/source-form.tsx
-msgid "Not reviewed by Rakazo. Only add it if you trust this address."
-msgstr "Niesprawdzone przez Rakazo. Dodaj tylko wtedy, gdy ufasz temu adresowi."
+msgid "Not reviewed by Matcha bot. Only add it if you trust this address."
+msgstr "Niesprawdzone przez Matcha bot. Dodaj tylko wtedy, gdy ufasz temu adresowi."
 
 #: apps/mobile/app/(settings)/skills.tsx
 #: apps/web/src/components/integrations/skills-dialog.tsx
-msgid "Not reviewed by Rakazo. Review the source before adding."
-msgstr "Niezweryfikowane przez Rakazo. Przejrzyj kod źródłowy przed dodaniem."
+msgid "Not reviewed by Matcha bot. Review the source before adding."
+msgstr "Niezweryfikowane przez Matcha bot. Przejrzyj kod źródłowy przed dodaniem."
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/vault.ts
@@ -10814,12 +10814,12 @@ msgstr "Nie wysłano. Dotknij, aby spróbować ponownie"
 #: apps/mobile/app/(settings)/agent-import.tsx
 #: apps/web/src/pages/shell/bots/agent-import-plan.tsx
 #: apps/web/src/pages/shell/bots/import-status.ts
-msgid "Not supported in Rakazo"
-msgstr "Nieobsługiwane w Rakazo"
+msgid "Not supported in Matcha bot"
+msgstr "Nieobsługiwane w Matcha bot"
 
 #: apps/web/src/pages/shell/bots/agent-import-plan.tsx
-msgid "Not used by Rakazo"
-msgstr "Nieużywane przez Rakazo"
+msgid "Not used by Matcha bot"
+msgstr "Nieużywane przez Matcha bot"
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/plugin-catalog.ts
@@ -11190,8 +11190,8 @@ msgstr "Otwórz zdjęcie {0} z {1}"
 #: apps/web/src/pages/auth/JoinOrganization.tsx
 #: apps/web/src/pages/auth/Redeem.tsx
 #: apps/web/src/pages/SharedPage.tsx
-msgid "Open Rakazo"
-msgstr "Otwórz Rakazo"
+msgid "Open Matcha bot"
+msgstr "Otwórz Matcha bot"
 
 #: apps/web/src/components/models/SubscriptionSignInSteps.tsx
 msgid "Open settings"
@@ -11516,8 +11516,8 @@ msgid "Pairing did not return a session"
 msgstr "Parowanie nie zwróciło sesji"
 
 #: apps/mobile/app/pair.tsx
-msgid "Pairing is for Rakazo running on your computer. For a separate server, enter its address on the Server screen."
-msgstr "Parowanie dotyczy Rakazo działającego na Twoim komputerze. W przypadku osobnego serwera wpisz jego adres na ekranie Serwer."
+msgid "Pairing is for Matcha bot running on your computer. For a separate server, enter its address on the Server screen."
+msgstr "Parowanie dotyczy Matcha bot działającego na Twoim komputerze. W przypadku osobnego serwera wpisz jego adres na ekranie Serwer."
 
 #: apps/mobile/app/pair.tsx
 msgid "Pairing link"
@@ -12147,24 +12147,24 @@ msgstr "Cytaty"
 #: apps/web/src/pages/settings/AccountSettingsOverlay.tsx
 #: apps/web/src/pages/shell/bots/agent-import.tsx
 #: apps/web/src/pages/shell/bots/avatar-studio-popover.tsx
-msgid "Rakazo"
-msgstr "Rakazo"
+msgid "Matcha bot"
+msgstr "Matcha bot"
 
 #: apps/mobile/app/(settings)/billing.tsx
-msgid "Rakazo credits"
-msgstr "Środki Rakazo"
+msgid "Matcha bot credits"
+msgstr "Środki Matcha bot"
 
 #: apps/mobile/lib/billing/self-hosted-support.ts
-msgid "Rakazo is free to self-host. If you'd like to support it, subscribers can email support@rakazo.com for help."
-msgstr "Rakazo można bezpłatnie hostować samodzielnie. Jeśli chcesz wesprzeć projekt, subskrybenci mogą pisać po pomoc na support@rakazo.com."
+msgid "Matcha bot is free to self-host. If you'd like to support it, subscribers can email support@rakazo.com for help."
+msgstr "Matcha bot można bezpłatnie hostować samodzielnie. Jeśli chcesz wesprzeć projekt, subskrybenci mogą pisać po pomoc na support@rakazo.com."
 
 #: apps/web/src/components/models/ProviderSettingsForm.tsx
-msgid "rakazo-shared and IDs starting with bot- are reserved for Rakazo."
-msgstr "Nazwy rakazo-shared i identyfikatory zaczynające się od bot- są zastrzeżone dla Rakazo."
+msgid "rakazo-shared and IDs starting with bot- are reserved for Matcha bot."
+msgstr "Nazwy rakazo-shared i identyfikatory zaczynające się od bot- są zastrzeżone dla Matcha bot."
 
 #: apps/mobile/app/(settings)/account.tsx
-msgid "Rate Rakazo"
-msgstr "Oceń Rakazo"
+msgid "Rate Matcha bot"
+msgstr "Oceń Matcha bot"
 
 #. placeholder {0}: number.format(rating)
 #: apps/mobile/components/thread/products-block.tsx
@@ -12243,8 +12243,8 @@ msgid "Recall from banks"
 msgstr "Odczytuj z banków"
 
 #: apps/web/src/components/models/ProviderSettingsForm.tsx
-msgid "Recall from this peer; save to Rakazo’s own peers."
-msgstr "Odczytuj z tego peera; zapisuj we własnych peerach Rakazo."
+msgid "Recall from this peer; save to Matcha bot’s own peers."
+msgstr "Odczytuj z tego peera; zapisuj we własnych peerach Matcha bot."
 
 #: apps/web/src/components/models/ProviderSettingsForm.tsx
 msgid "Recall only"
@@ -13081,8 +13081,8 @@ msgstr "Wróć do skrzynki odbiorczej"
 
 #: apps/web/src/pages/integrations/ConnectionCallback.tsx
 #: apps/web/src/pages/integrations/McpOAuthCallback.tsx
-msgid "Return to Rakazo"
-msgstr "Wróć do Rakazo"
+msgid "Return to Matcha bot"
+msgstr "Wróć do Matcha bot"
 
 #. placeholder {0}: bot.name
 #. placeholder {0}: row.name
@@ -13757,8 +13757,8 @@ msgstr "Przewodnik po samodzielnym hostingu"
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/model-provider.ts
-msgid "Self-hosting setup: install the CLI on the computer running Rakazo, run this command to sign in, then select Verify."
-msgstr "Konfiguracja własnego serwera: zainstaluj CLI na komputerze, na którym działa Rakazo, uruchom to polecenie, aby się zalogować, a następnie wybierz Zweryfikuj."
+msgid "Self-hosting setup: install the CLI on the computer running Matcha bot, run this command to sign in, then select Verify."
+msgstr "Konfiguracja własnego serwera: zainstaluj CLI na komputerze, na którym działa Matcha bot, uruchom to polecenie, aby się zalogować, a następnie wybierz Zweryfikuj."
 
 #: apps/mobile/app/(settings)/feedback/index.tsx
 #: apps/mobile/app/mail/index.tsx
@@ -13963,8 +13963,8 @@ msgid "Set routines, stay in flow"
 msgstr "Ustaw rutyny, nie trać rytmu"
 
 #: apps/web/src/pages/auth/Auth.tsx
-msgid "Set up Rakazo"
-msgstr "Skonfiguruj Rakazo"
+msgid "Set up Matcha bot"
+msgstr "Skonfiguruj Matcha bot"
 
 #: apps/mobile/app/(settings)/_layout.tsx
 #: apps/mobile/components/calls/CallCard.tsx
@@ -14321,8 +14321,8 @@ msgstr "Zaloguj się ponownie do {0}"
 
 #: apps/mobile/app/sign-in.tsx
 #: apps/web/src/pages/auth/Auth.tsx
-msgid "Sign in to Rakazo"
-msgstr "Zaloguj się do Rakazo"
+msgid "Sign in to Matcha bot"
+msgstr "Zaloguj się do Matcha bot"
 
 #: apps/web/src/components/computers/ComputerDeviceSettings.tsx
 msgid "Sign in to the desktop app on a computer to let your bots use it."
@@ -14361,8 +14361,8 @@ msgid "Sign up"
 msgstr "Zarejestruj się"
 
 #: apps/mobile/app/sign-in.tsx
-msgid "Sign up for Rakazo"
-msgstr "Zarejestruj się w Rakazo"
+msgid "Sign up for Matcha bot"
+msgstr "Zarejestruj się w Matcha bot"
 
 #: apps/web/src/pages/settings/OrganizationVaultSettings.tsx
 msgid "Sign-in button label"
@@ -14772,8 +14772,8 @@ msgid "Start the connection from your MCP client."
 msgstr "Rozpocznij połączenie w kliencie MCP."
 
 #: apps/mobile/app/paywall.tsx
-msgid "Start using Rakazo"
-msgstr "Zacznij korzystać z Rakazo"
+msgid "Start using Matcha bot"
+msgstr "Zacznij korzystać z Matcha bot"
 
 #: apps/web/src/pages/shell/composer/composer-parts.tsx
 msgid "Start voice chat"
@@ -14981,8 +14981,8 @@ msgstr "Wsparcie za $25 / miesiąc"
 
 #: apps/mobile/app/(settings)/account.tsx
 #: apps/mobile/lib/billing/self-hosted-support.ts
-msgid "Support Rakazo"
-msgstr "Wesprzyj Rakazo"
+msgid "Support Matcha bot"
+msgstr "Wesprzyj Matcha bot"
 
 #: apps/mobile/app/(settings)/model-settings.tsx
 #: apps/web/src/pages/model-settings/model-settings-panel.tsx
@@ -15155,12 +15155,12 @@ msgid "Test connection"
 msgstr "Testuj połączenie"
 
 #: apps/web/src/components/billing/CreditChoice.tsx
-msgid "Thanks for being an early user. Running Rakazo in the cloud has real costs, so it's now paid. It's still free if you <0>self-host</0>."
-msgstr "Dziękujemy, że jesteś z nami od początku. Utrzymanie Rakazo w chmurze generuje realne koszty, dlatego jest teraz płatne. Nadal jest bezpłatne, jeśli <0>hostujesz je samodzielnie</0>."
+msgid "Thanks for being an early user. Running Matcha bot in the cloud has real costs, so it's now paid. It's still free if you <0>self-host</0>."
+msgstr "Dziękujemy, że jesteś z nami od początku. Utrzymanie Matcha bot w chmurze generuje realne koszty, dlatego jest teraz płatne. Nadal jest bezpłatne, jeśli <0>hostujesz je samodzielnie</0>."
 
 #: apps/mobile/app/paywall.tsx
-msgid "Thanks for being an early user. Running Rakazo in the cloud has real costs, so it's now paid. It's still free if you self-host."
-msgstr "Dziękujemy, że jesteś z nami od początku. Utrzymanie Rakazo w chmurze generuje realne koszty, dlatego jest teraz płatne. Nadal jest bezpłatne, jeśli hostujesz je samodzielnie."
+msgid "Thanks for being an early user. Running Matcha bot in the cloud has real costs, so it's now paid. It's still free if you self-host."
+msgstr "Dziękujemy, że jesteś z nami od początku. Utrzymanie Matcha bot w chmurze generuje realne koszty, dlatego jest teraz płatne. Nadal jest bezpłatne, jeśli hostujesz je samodzielnie."
 
 #: apps/mobile/app/(settings)/feedback/index.tsx
 #: apps/web/src/components/account/FeedbackDialog.tsx
@@ -15173,16 +15173,16 @@ msgid "That address isn't available"
 msgstr "Ten adres jest niedostępny"
 
 #: apps/mobile/app/pair.tsx
-msgid "That doesn’t look like a Rakazo pairing link."
-msgstr "To nie wygląda na link do parowania Rakazo."
+msgid "That doesn’t look like a Matcha bot pairing link."
+msgstr "To nie wygląda na link do parowania Matcha bot."
 
 #: apps/mobile/lib/api/endpoint.ts
 msgid "That doesn’t look like a URL"
 msgstr "To nie wygląda na adres URL"
 
 #: apps/web/src/lib/bots/agent-import-errors.ts
-msgid "That isn't a bot export from Rakazo."
-msgstr "To nie jest eksport bota z Rakazo."
+msgid "That isn't a bot export from Matcha bot."
+msgstr "To nie jest eksport bota z Matcha bot."
 
 #: apps/mobile/lib/bots/grok-bot-import.ts
 msgid "That isn't a Grok Bot export. Choose the .zip or paste the Bot's whole reply."
@@ -15193,8 +15193,8 @@ msgid "That isn't a Grok Bot export. Paste the Bot's whole reply."
 msgstr "To nie jest eksport z Grok Bot. Wklej całą odpowiedź Bota."
 
 #: apps/mobile/lib/api/endpoint.ts
-msgid "That URL did not look like a Rakazo server"
-msgstr "Ten adres nie wskazuje na serwer Rakazo"
+msgid "That URL did not look like a Matcha bot server"
+msgstr "Ten adres nie wskazuje na serwer Matcha bot"
 
 #: apps/mobile/lib/api/endpoint.ts
 msgid "That URL is missing a host"
@@ -15374,8 +15374,8 @@ msgstr "Token logowania wygasł lub został unieważniony. Połącz ponownie teg
 
 #: apps/mobile/app/meeting-transcript.tsx
 #: apps/web/src/pages/shell/meetings/meeting-transcript.tsx
-msgid "The transcript will be removed from Rakazo."
-msgstr "Transkrypcja zostanie usunięta z Rakazo."
+msgid "The transcript will be removed from Matcha bot."
+msgstr "Transkrypcja zostanie usunięta z Matcha bot."
 
 #: apps/mobile/app/(settings)/billing.tsx
 #: apps/web/src/components/billing/ModelCredits.tsx
@@ -15574,8 +15574,8 @@ msgstr "Ten adres e-mail ma już konto. Zaloguj się tak jak wcześniej, a potem
 
 #: apps/mobile/lib/bots/grok-bot-import.ts
 #: apps/web/src/lib/bots/agent-import-errors.ts
-msgid "This export is newer than Rakazo can read. Update Rakazo and try again."
-msgstr "Ten eksport jest nowszy, niż Rakazo potrafi odczytać. Zaktualizuj Rakazo i spróbuj ponownie."
+msgid "This export is newer than Matcha bot can read. Update Matcha bot and try again."
+msgstr "Ten eksport jest nowszy, niż Matcha bot potrafi odczytać. Zaktualizuj Matcha bot i spróbuj ponownie."
 
 #: apps/mobile/lib/bots/grok-bot-import.ts
 #: apps/web/src/lib/bots/agent-import-errors.ts
@@ -15786,8 +15786,8 @@ msgid "This server did not request browser authorization."
 msgstr "Ten serwer nie zażądał autoryzacji w przeglądarce."
 
 #: apps/web/src/pages/routines/routine-editor/mcp-event-fields.tsx
-msgid "This server has no events Rakazo can watch"
-msgstr "Ten serwer nie ma zdarzeń, które Rakazo może obserwować"
+msgid "This server has no events Matcha bot can watch"
+msgstr "Ten serwer nie ma zdarzeń, które Matcha bot może obserwować"
 
 #: apps/web/src/pages/integrations/McpServersOverlay.tsx
 msgid "This server is already connected. Disconnect it first to authorize again."
@@ -15818,8 +15818,8 @@ msgstr "Ta przestrzeń ma własny sejf. Jej boty zapisują i używają elementó
 
 #: apps/mobile/app/(settings)/model-connection.tsx
 #: apps/web/src/pages/model-settings/connection-controls.tsx
-msgid "This subscription sign-in is not available in Rakazo yet. Use a deployment credential or choose another provider."
-msgstr "To logowanie przez subskrypcję nie jest jeszcze dostępne w Rakazo. Użyj danych uwierzytelniających wdrożenia lub wybierz innego dostawcę."
+msgid "This subscription sign-in is not available in Matcha bot yet. Use a deployment credential or choose another provider."
+msgstr "To logowanie przez subskrypcję nie jest jeszcze dostępne w Matcha bot. Użyj danych uwierzytelniających wdrożenia lub wybierz innego dostawcę."
 
 #: apps/mobile/app/(settings)/bot-template.tsx
 msgid "This template is no longer available."
@@ -16385,8 +16385,8 @@ msgid "Update progress"
 msgstr "Postęp aktualizacji"
 
 #: apps/web/src/lib/integrations/meeting-calendar-connect.ts
-msgid "Update Rakazo to connect your calendar from the desktop app."
-msgstr "Zaktualizuj Rakazo, aby połączyć kalendarz z aplikacji na komputer."
+msgid "Update Matcha bot to connect your calendar from the desktop app."
+msgstr "Zaktualizuj Matcha bot, aby połączyć kalendarz z aplikacji na komputer."
 
 #: apps/mobile/lib/api/client-update.ts
 #: apps/web/src/lib/platform/client-update.ts
@@ -16588,8 +16588,8 @@ msgstr "Do haseł używaj opcji Chronione wprowadzanie."
 
 #: apps/mobile/app/(settings)/billing.tsx
 #: apps/web/src/components/billing/ModelCredits.tsx
-msgid "Use Rakazo credits"
-msgstr "Użyj środków Rakazo"
+msgid "Use Matcha bot credits"
+msgstr "Użyj środków Matcha bot"
 
 #: apps/mobile/components/settings/space-bots-model.tsx
 msgid "Use space default"
@@ -16937,8 +16937,8 @@ msgstr "Witaj ponownie"
 #: apps/mobile/app/(settings)/signup-survey.tsx
 #: apps/mobile/app/sign-in.tsx
 #: apps/web/src/components/account/SignupSurvey.tsx
-msgid "Welcome to Rakazo"
-msgstr "Witaj w Rakazo"
+msgid "Welcome to Matcha bot"
+msgstr "Witaj w Matcha bot"
 
 #: apps/web/src/pages/shell/create-delete-dialogs.tsx
 msgid "What about its memories?"
@@ -16950,8 +16950,8 @@ msgstr "Z czego może korzystać ta przestrzeń?"
 
 #: apps/mobile/app/(settings)/signup-survey.tsx
 #: apps/web/src/components/account/SignupSurvey.tsx
-msgid "What do you most want Rakazo to help with?"
-msgstr "W czym Rakazo ma Ci najbardziej pomóc?"
+msgid "What do you most want Matcha bot to help with?"
+msgstr "W czym Matcha bot ma Ci najbardziej pomóc?"
 
 #: apps/web/src/pages/shell/chat/message-cards.tsx
 msgid "What do you want me on first?"

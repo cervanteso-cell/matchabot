@@ -1,11 +1,11 @@
 {
   "ios": {
-    "NSCameraUsageDescription": "يستخدم Rakazo الكاميرا لتتمكن من إرفاق صور برسالة إلى بوت.",
-    "NSPhotoLibraryUsageDescription": "يستخدم Rakazo مكتبة الصور لتتمكن من إرفاق صور برسالة إلى بوت.",
-    "NSPhotoLibraryAddUsageDescription": "يحفظ Rakazo في مكتبة الصور الصور ومقاطع الفيديو التي تنزّلها من المُخرَجات.",
-    "NSLocalNetworkUsageDescription": "يتصل Rakazo بخادم Rakazo مستضاف ذاتيًا على شبكتك المحلية.",
-    "NSMicrophoneUsageDescription": "يستخدم Rakazo الميكروفون للمكالمات الصوتية مع بوتاتك.",
-    "NSSpeechRecognitionUsageDescription": "يحوّل Rakazo كلامك إلى رسائل أثناء المكالمات الصوتية.",
-    "NSFaceIDUsageDescription": "اسمح لـ Rakazo باستخدام Face ID."
+    "NSCameraUsageDescription": "يستخدم Matcha bot الكاميرا لتتمكن من إرفاق صور برسالة إلى بوت.",
+    "NSPhotoLibraryUsageDescription": "يستخدم Matcha bot مكتبة الصور لتتمكن من إرفاق صور برسالة إلى بوت.",
+    "NSPhotoLibraryAddUsageDescription": "يحفظ Matcha bot في مكتبة الصور الصور ومقاطع الفيديو التي تنزّلها من المُخرَجات.",
+    "NSLocalNetworkUsageDescription": "يتصل Matcha bot بخادم Matcha bot مستضاف ذاتيًا على شبكتك المحلية.",
+    "NSMicrophoneUsageDescription": "يستخدم Matcha bot الميكروفون للمكالمات الصوتية مع بوتاتك.",
+    "NSSpeechRecognitionUsageDescription": "يحوّل Matcha bot كلامك إلى رسائل أثناء المكالمات الصوتية.",
+    "NSFaceIDUsageDescription": "اسمح لـ Matcha bot باستخدام Face ID."
   }
 }
