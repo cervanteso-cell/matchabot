@@ -1310,8 +1310,8 @@ msgid "A shared task list and kanban board your bots can work on"
 msgstr "Danh sách tác vụ và bảng kanban dùng chung để trợ lý của bạn xử lý"
 
 #: apps/mobile/app/paywall.tsx
-msgid "A subscription is required to use Rakazo."
-msgstr "Cần có gói đăng ký để dùng Rakazo."
+msgid "A subscription is required to use Matcha bot."
+msgstr "Cần có gói đăng ký để dùng Matcha bot."
 
 #: apps/mobile/app/(settings)/labs.tsx
 #: apps/web/src/pages/settings/LabsSettingsPanel.tsx
@@ -2120,12 +2120,12 @@ msgid "Allow phones to connect"
 msgstr "Cho phép điện thoại kết nối"
 
 #: apps/web/src/pages/shell/sidebar/PointAskOffer.tsx
-msgid "Allow Rakazo to identify the text and controls you point to in other apps."
-msgstr "Cho phép Rakazo nhận diện văn bản và các nút điều khiển bạn trỏ tới trong các ứng dụng khác."
+msgid "Allow Matcha bot to identify the text and controls you point to in other apps."
+msgstr "Cho phép Matcha bot nhận diện văn bản và các nút điều khiển bạn trỏ tới trong các ứng dụng khác."
 
 #: apps/web/src/lib/calls/dictation.ts
-msgid "Allow Rakazo to use Speech Recognition and the microphone in System Settings."
-msgstr "Cho phép Rakazo dùng Nhận dạng giọng nói và micro trong Cài đặt hệ thống."
+msgid "Allow Matcha bot to use Speech Recognition and the microphone in System Settings."
+msgstr "Cho phép Matcha bot dùng Nhận dạng giọng nói và micro trong Cài đặt hệ thống."
 
 #: apps/mobile/lib/calls/call-session.ts
 #: apps/mobile/lib/composer/composer-dictation.ts
@@ -4023,8 +4023,8 @@ msgstr "Chọn thư mục"
 
 #: apps/web/src/components/billing/CreditChoice.tsx
 #: apps/web/src/components/billing/SubscriptionGate.tsx
-msgid "Choose how to use Rakazo"
-msgstr "Chọn cách dùng Rakazo"
+msgid "Choose how to use Matcha bot"
+msgstr "Chọn cách dùng Matcha bot"
 
 #: apps/web/src/pages/settings/PointAskSettings.tsx
 msgid "Choose provider"
@@ -4035,8 +4035,8 @@ msgid "Choose Same network to pair a phone on trusted Wi-Fi over plain HTTP."
 msgstr "Chọn Cùng mạng để ghép nối điện thoại qua Wi-Fi tin cậy bằng HTTP thường."
 
 #: apps/mobile/lib/api/client-update.ts
-msgid "Choose where you installed Rakazo."
-msgstr "Chọn nơi bạn đã cài Rakazo."
+msgid "Choose where you installed Matcha bot."
+msgstr "Chọn nơi bạn đã cài Matcha bot."
 
 #: apps/web/src/pages/shell/bots/agent-import.tsx
 msgid "Choose your {home} folder, or a backup of it."
@@ -4597,8 +4597,8 @@ msgid "Connect {app}"
 msgstr "Kết nối {app}"
 
 #: apps/web/src/pages/shell/meetings/meeting-calendar.tsx
-msgid "Connect {calendarLabel} with an app password made for Rakazo. Rakazo reads your upcoming meetings, and you choose which ones your bot joins."
-msgstr "Kết nối {calendarLabel} bằng mật khẩu ứng dụng tạo riêng cho Rakazo. Rakazo đọc các cuộc họp sắp tới của bạn, và bạn chọn những cuộc họp mà trợ lý của bạn tham gia."
+msgid "Connect {calendarLabel} with an app password made for Matcha bot. Matcha bot reads your upcoming meetings, and you choose which ones your bot joins."
+msgstr "Kết nối {calendarLabel} bằng mật khẩu ứng dụng tạo riêng cho Matcha bot. Matcha bot đọc các cuộc họp sắp tới của bạn, và bạn chọn những cuộc họp mà trợ lý của bạn tham gia."
 
 #: apps/mobile/app/(settings)/integrations.tsx
 #: apps/mobile/app/(settings)/wallet.tsx
@@ -4702,8 +4702,8 @@ msgstr "Kết nối AI của bạn"
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/run-error.ts
-msgid "Connect your own API key in Models or choose Rakazo credits in Billing."
-msgstr "Kết nối khoá API của riêng bạn trong Mô hình, hoặc chọn tín dụng Rakazo trong Thanh toán."
+msgid "Connect your own API key in Models or choose Matcha bot credits in Billing."
+msgstr "Kết nối khoá API của riêng bạn trong Mô hình, hoặc chọn tín dụng Matcha bot trong Thanh toán."
 
 #: apps/mobile/app/(settings)/messaging.tsx
 msgid "Connect your own free Linq account in the web or desktop app."
@@ -8363,8 +8363,8 @@ msgid "Ends in {reset}"
 msgstr "Kết thúc sau {reset}"
 
 #: apps/web/src/pages/shell/composer/github-star-prompt.tsx
-msgid "Enjoying Rakazo?"
-msgstr "Bạn thấy Rakazo thế nào?"
+msgid "Enjoying Matcha bot?"
+msgstr "Bạn thấy Matcha bot thế nào?"
 
 #: packages/i18n/src/user-error.ts
 msgid "Enter a password"
@@ -9520,8 +9520,8 @@ msgstr "Cách nâng cấp"
 
 #: apps/mobile/app/(settings)/signup-survey.tsx
 #: apps/web/src/components/account/SignupSurvey.tsx
-msgid "How will you use Rakazo?"
-msgstr "Bạn sẽ dùng Rakazo để làm gì?"
+msgid "How will you use Matcha bot?"
+msgstr "Bạn sẽ dùng Matcha bot để làm gì?"
 
 #: apps/mobile/components/models/compatible-endpoint-form.tsx
 msgid "http://127.0.0.1:8000/v1"
@@ -9721,8 +9721,8 @@ msgid "In use"
 msgstr "Đang dùng"
 
 #: apps/mobile/app/(settings)/model-connection.tsx
-msgid "In your browser, sign in and paste this code when asked. Then return to Rakazo."
-msgstr "Trong trình duyệt, hãy đăng nhập và dán mã này khi được hỏi. Sau đó quay lại Rakazo."
+msgid "In your browser, sign in and paste this code when asked. Then return to Matcha bot."
+msgstr "Trong trình duyệt, hãy đăng nhập và dán mã này khi được hỏi. Sau đó quay lại Matcha bot."
 
 #: apps/mobile/app/meetings.tsx
 msgid "In-person meeting"
@@ -10291,8 +10291,8 @@ msgid "Let bots use this computer"
 msgstr "Cho trợ lý dùng máy tính này"
 
 #: apps/web/src/pages/shell/sidebar/PointAskOffer.tsx
-msgid "Let Rakazo include a picture when you select an area. You can still pick text without this permission."
-msgstr "Cho phép Rakazo đính kèm hình ảnh khi bạn chọn một vùng. Bạn vẫn có thể chọn văn bản mà không cần quyền này."
+msgid "Let Matcha bot include a picture when you select an area. You can still pick text without this permission."
+msgstr "Cho phép Matcha bot đính kèm hình ảnh khi bạn chọn một vùng. Bạn vẫn có thể chọn văn bản mà không cần quyền này."
 
 #: apps/mobile/app/(settings)/general.tsx
 #: apps/web/src/pages/settings/AppearancePicker.tsx
@@ -12206,8 +12206,8 @@ msgid "Not in {organizationName}. They'll only see this Space."
 msgstr "Không thuộc {organizationName}. Họ chỉ thấy không gian này."
 
 #: apps/web/src/pages/shell/bots/import-status.ts
-msgid "Not in Rakazo's catalog"
-msgstr "Không có trong danh mục của Rakazo"
+msgid "Not in Matcha bot's catalog"
+msgstr "Không có trong danh mục của Matcha bot"
 
 #: apps/mobile/app/(settings)/integrations.tsx
 #: apps/web/src/pages/plugins/plugin-browse.tsx
@@ -12236,13 +12236,13 @@ msgstr "Không phải trang HTTPS"
 
 #: apps/web/src/pages/integrations/McpServerForm.tsx
 #: apps/web/src/pages/plugins/source-form.tsx
-msgid "Not reviewed by Rakazo. Only add it if you trust this address."
-msgstr "Chưa được Rakazo kiểm duyệt. Chỉ thêm nếu bạn tin địa chỉ này."
+msgid "Not reviewed by Matcha bot. Only add it if you trust this address."
+msgstr "Chưa được Matcha bot kiểm duyệt. Chỉ thêm nếu bạn tin địa chỉ này."
 
 #: apps/mobile/app/(settings)/skills.tsx
 #: apps/web/src/components/integrations/skills-dialog.tsx
-msgid "Not reviewed by Rakazo. Review the source before adding."
-msgstr "Chưa được Rakazo kiểm duyệt. Hãy xem mã nguồn trước khi thêm."
+msgid "Not reviewed by Matcha bot. Review the source before adding."
+msgstr "Chưa được Matcha bot kiểm duyệt. Hãy xem mã nguồn trước khi thêm."
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/vault.ts
@@ -12271,12 +12271,12 @@ msgstr "Chưa gửi. Chạm để thử lại"
 
 #: apps/web/src/pages/shell/bots/import-status.ts
 #: packages/i18n/src/import-need.ts
-msgid "Not supported in Rakazo"
-msgstr "Rakazo chưa hỗ trợ"
+msgid "Not supported in Matcha bot"
+msgstr "Matcha bot chưa hỗ trợ"
 
 #: packages/i18n/src/import-need.ts
-msgid "Not used by Rakazo"
-msgstr "Rakazo không dùng"
+msgid "Not used by Matcha bot"
+msgstr "Matcha bot không dùng"
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/plugin-catalog.ts
@@ -12449,8 +12449,8 @@ msgid "On your computer, open Settings → Computers & phones. Turn on Phone acc
 msgstr "Trên máy tính, mở Cài đặt → Máy tính & điện thoại. Bật Quyền truy cập từ điện thoại và chọn Ghép nối điện thoại. Quét mã QR bằng camera hoặc dán liên kết bên dưới."
 
 #: apps/mobile/lib/pages/page-widget.tsx
-msgid "On your Home Screen, touch and hold, then choose Edit → Add Widget → Rakazo → Page. Edit the widget to select this page."
-msgstr "Trên Màn hình chính, chạm và giữ, rồi chọn Sửa → Thêm tiện ích → Rakazo → Trang. Sửa tiện ích để chọn trang này."
+msgid "On your Home Screen, touch and hold, then choose Edit → Add Widget → Matcha bot → Page. Edit the widget to select this page."
+msgstr "Trên Màn hình chính, chạm và giữ, rồi chọn Sửa → Thêm tiện ích → Matcha bot → Trang. Sửa tiện ích để chọn trang này."
 
 #: apps/web/src/lib/calls/live-voice-client.ts
 msgid "On-device transcription is unavailable. Check your Mac’s speech language or turn off local transcription in Live control."
@@ -12661,8 +12661,8 @@ msgid "Open in new window"
 msgstr "Mở trong cửa sổ mới"
 
 #: apps/web/src/pages/shell/point-ask/point-ask-layout.tsx
-msgid "Open in Rakazo"
-msgstr "Mở trong Rakazo"
+msgid "Open in Matcha bot"
+msgstr "Mở trong Matcha bot"
 
 #: apps/web/src/components/pages/SharePopover.tsx
 msgid "Open link"
@@ -12688,8 +12688,8 @@ msgstr "Mở ảnh {0}/{1}"
 #: apps/web/src/pages/auth/JoinOrganization.tsx
 #: apps/web/src/pages/auth/Redeem.tsx
 #: apps/web/src/pages/SharedPage.tsx
-msgid "Open Rakazo"
-msgstr "Mở Rakazo"
+msgid "Open Matcha bot"
+msgstr "Mở Matcha bot"
 
 #: apps/web/src/pages/settings/PointAskSettings.tsx
 msgid "Open Screen Recording"
@@ -13081,8 +13081,8 @@ msgid "Pairing did not return a session"
 msgstr "Không nhận được phiên sau khi ghép nối"
 
 #: apps/mobile/app/pair.tsx
-msgid "Pairing is for Rakazo running on your computer. For a separate server, enter its address on the Server screen."
-msgstr "Ghép nối dành cho Rakazo chạy trên máy tính của bạn. Với máy chủ riêng biệt, hãy nhập địa chỉ của nó ở màn hình Máy chủ."
+msgid "Pairing is for Matcha bot running on your computer. For a separate server, enter its address on the Server screen."
+msgstr "Ghép nối dành cho Matcha bot chạy trên máy tính của bạn. Với máy chủ riêng biệt, hãy nhập địa chỉ của nó ở màn hình Máy chủ."
 
 #: apps/mobile/app/pair.tsx
 msgid "Pairing link"
@@ -13457,8 +13457,8 @@ msgid "Point and Ask"
 msgstr "Chỉ và Hỏi"
 
 #: apps/web/src/pages/shell/point-ask/point-ask-layout.tsx
-msgid "Point and Ask needs a private chat. For voice control, choose Live control from the Rakazo menu."
-msgstr "Chỉ và Hỏi cần một cuộc trò chuyện riêng tư. Để điều khiển bằng giọng nói, hãy chọn Điều khiển trực tiếp từ menu Rakazo."
+msgid "Point and Ask needs a private chat. For voice control, choose Live control from the Matcha bot menu."
+msgstr "Chỉ và Hỏi cần một cuộc trò chuyện riêng tư. Để điều khiển bằng giọng nói, hãy chọn Điều khiển trực tiếp từ menu Matcha bot."
 
 #: apps/web/src/pages/settings/settings-nav.ts
 msgid "Point Ask"
@@ -13780,21 +13780,21 @@ msgstr "Mũ đi mưa"
 
 #: apps/mobile/app/(settings)/ai-data-sharing.tsx
 #: apps/web/src/pages/shell/bots/agent-import.tsx
-msgid "Rakazo"
-msgstr "Rakazo"
+msgid "Matcha bot"
+msgstr "Matcha bot"
 
 #: apps/mobile/app/(settings)/billing.tsx
 #: apps/web/src/pages/onboarding/use-onboarding-model.ts
-msgid "Rakazo credits"
-msgstr "Tín dụng Rakazo"
+msgid "Matcha bot credits"
+msgstr "Tín dụng Matcha bot"
 
 #: apps/mobile/lib/billing/self-hosted-support.ts
-msgid "Rakazo is free to self-host. If you'd like to support it, subscribers can email support@rakazo.com for help."
-msgstr "Rakazo miễn phí khi tự lưu trữ. Nếu bạn muốn ủng hộ, người đăng ký có thể email support@rakazo.com để được hỗ trợ."
+msgid "Matcha bot is free to self-host. If you'd like to support it, subscribers can email support@rakazo.com for help."
+msgstr "Matcha bot miễn phí khi tự lưu trữ. Nếu bạn muốn ủng hộ, người đăng ký có thể email support@rakazo.com để được hỗ trợ."
 
 #: apps/web/src/components/models/ProviderSettingsForm.tsx
-msgid "rakazo-shared and IDs starting with bot- are reserved for Rakazo."
-msgstr "rakazo-shared và các ID bắt đầu bằng bot- được dành riêng cho Rakazo."
+msgid "rakazo-shared and IDs starting with bot- are reserved for Matcha bot."
+msgstr "rakazo-shared và các ID bắt đầu bằng bot- được dành riêng cho Matcha bot."
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/avatar-messages.ts
@@ -13802,8 +13802,8 @@ msgid "Ranger"
 msgstr "Kiểm lâm"
 
 #: apps/mobile/app/(settings)/account.tsx
-msgid "Rate Rakazo"
-msgstr "Đánh giá Rakazo"
+msgid "Rate Matcha bot"
+msgstr "Đánh giá Matcha bot"
 
 #. placeholder {0}: number.format(rating)
 #: apps/mobile/components/thread/products-block.tsx
@@ -13890,8 +13890,8 @@ msgid "Recall from banks"
 msgstr "Truy xuất từ kho"
 
 #: apps/web/src/components/models/ProviderSettingsForm.tsx
-msgid "Recall from this peer; save to Rakazo’s own peers."
-msgstr "Truy xuất từ peer này; lưu vào các peer của Rakazo."
+msgid "Recall from this peer; save to Matcha bot’s own peers."
+msgstr "Truy xuất từ peer này; lưu vào các peer của Matcha bot."
 
 #: apps/web/src/components/models/ProviderSettingsForm.tsx
 msgid "Recall only"
@@ -14864,8 +14864,8 @@ msgstr "Quay lại hộp thư"
 
 #: apps/web/src/pages/integrations/ConnectionCallback.tsx
 #: apps/web/src/pages/integrations/McpOAuthCallback.tsx
-msgid "Return to Rakazo"
-msgstr "Quay lại Rakazo"
+msgid "Return to Matcha bot"
+msgstr "Quay lại Matcha bot"
 
 #. placeholder {0}: bot.name
 #. placeholder {0}: row.name
@@ -15617,8 +15617,8 @@ msgstr "Hướng dẫn tự lưu trữ"
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/model-provider.ts
-msgid "Self-hosting setup: install the CLI on the computer running Rakazo, run this command to sign in, then select Verify."
-msgstr "Thiết lập tự lưu trữ: cài CLI trên máy tính đang chạy Rakazo, chạy lệnh này để đăng nhập, rồi chọn Xác minh."
+msgid "Self-hosting setup: install the CLI on the computer running Matcha bot, run this command to sign in, then select Verify."
+msgstr "Thiết lập tự lưu trữ: cài CLI trên máy tính đang chạy Matcha bot, chạy lệnh này để đăng nhập, rồi chọn Xác minh."
 
 #: apps/mobile/app/(settings)/feedback/index.tsx
 #: apps/mobile/app/mail/index.tsx
@@ -15880,8 +15880,8 @@ msgid "Set up admin"
 msgstr "Thiết lập quản trị viên"
 
 #: apps/web/src/pages/auth/Auth.tsx
-msgid "Set up Rakazo"
-msgstr "Thiết lập Rakazo"
+msgid "Set up Matcha bot"
+msgstr "Thiết lập Matcha bot"
 
 #: apps/mobile/app/(settings)/messaging.tsx
 msgid "Set up server chat apps in the web or desktop app."
@@ -16311,8 +16311,8 @@ msgstr "Đăng nhập lại {0}"
 
 #: apps/mobile/app/sign-in.tsx
 #: apps/web/src/pages/auth/Auth.tsx
-msgid "Sign in to Rakazo"
-msgstr "Đăng nhập Rakazo"
+msgid "Sign in to Matcha bot"
+msgstr "Đăng nhập Matcha bot"
 
 #: apps/web/src/components/computers/ComputerDeviceSettings.tsx
 msgid "Sign in to the desktop app on a computer to let your bots use it."
@@ -16355,8 +16355,8 @@ msgid "Sign up for a free <0>Linq account<1/></0> to connect your own number."
 msgstr "Đăng ký <0>tài khoản Linq<1/></0> miễn phí để kết nối số điện thoại của riêng bạn."
 
 #: apps/mobile/app/sign-in.tsx
-msgid "Sign up for Rakazo"
-msgstr "Đăng ký Rakazo"
+msgid "Sign up for Matcha bot"
+msgstr "Đăng ký Matcha bot"
 
 #: apps/web/src/pages/settings/OrganizationVaultSettings.tsx
 msgid "Sign-in button label"
@@ -16786,8 +16786,8 @@ msgid "Start the connection from your MCP client."
 msgstr "Bắt đầu kết nối từ client MCP của bạn."
 
 #: apps/mobile/app/paywall.tsx
-msgid "Start using Rakazo"
-msgstr "Bắt đầu dùng Rakazo"
+msgid "Start using Matcha bot"
+msgstr "Bắt đầu dùng Matcha bot"
 
 #: apps/web/src/pages/shell/composer/composer-parts.tsx
 msgid "Start voice chat"
@@ -17038,8 +17038,8 @@ msgstr "Hỗ trợ với $25 / tháng"
 
 #: apps/mobile/app/(settings)/account.tsx
 #: apps/mobile/lib/billing/self-hosted-support.ts
-msgid "Support Rakazo"
-msgstr "Ủng hộ Rakazo"
+msgid "Support Matcha bot"
+msgstr "Ủng hộ Matcha bot"
 
 #: apps/mobile/app/(settings)/model-settings.tsx
 #: apps/web/src/pages/model-settings/model-settings-panel.tsx
@@ -17225,12 +17225,12 @@ msgid "Test connection"
 msgstr "Kiểm tra kết nối"
 
 #: apps/web/src/components/billing/CreditChoice.tsx
-msgid "Thanks for being an early user. Running Rakazo in the cloud has real costs, so it's now paid. It's still free if you <0>self-host</0>."
-msgstr "Cảm ơn bạn đã dùng sớm. Chạy Rakazo trên đám mây có chi phí thật, nên giờ đã tính phí. Vẫn miễn phí nếu bạn <0>tự lưu trữ</0>."
+msgid "Thanks for being an early user. Running Matcha bot in the cloud has real costs, so it's now paid. It's still free if you <0>self-host</0>."
+msgstr "Cảm ơn bạn đã dùng sớm. Chạy Matcha bot trên đám mây có chi phí thật, nên giờ đã tính phí. Vẫn miễn phí nếu bạn <0>tự lưu trữ</0>."
 
 #: apps/mobile/app/paywall.tsx
-msgid "Thanks for being an early user. Running Rakazo in the cloud has real costs, so it's now paid. It's still free if you self-host."
-msgstr "Cảm ơn bạn đã dùng sớm. Chạy Rakazo trên đám mây có chi phí thật, nên giờ đã tính phí. Vẫn miễn phí nếu bạn tự lưu trữ."
+msgid "Thanks for being an early user. Running Matcha bot in the cloud has real costs, so it's now paid. It's still free if you self-host."
+msgstr "Cảm ơn bạn đã dùng sớm. Chạy Matcha bot trên đám mây có chi phí thật, nên giờ đã tính phí. Vẫn miễn phí nếu bạn tự lưu trữ."
 
 #: apps/mobile/app/(settings)/feedback/index.tsx
 #: apps/web/src/components/account/FeedbackDialog.tsx
@@ -17243,8 +17243,8 @@ msgid "That address isn't available"
 msgstr "Địa chỉ đó không khả dụng"
 
 #: apps/mobile/app/pair.tsx
-msgid "That doesn’t look like a Rakazo pairing link."
-msgstr "Đây có vẻ không phải liên kết ghép nối Rakazo."
+msgid "That doesn’t look like a Matcha bot pairing link."
+msgstr "Đây có vẻ không phải liên kết ghép nối Matcha bot."
 
 #: apps/mobile/lib/api/endpoint.ts
 msgid "That doesn’t look like a URL"
@@ -17255,8 +17255,8 @@ msgid "That group is busy. Try again in a moment."
 msgstr "Nhóm đó đang bận. Hãy thử lại sau giây lát."
 
 #: apps/web/src/lib/bots/agent-import-errors.ts
-msgid "That isn't a bot export from Rakazo."
-msgstr "Đó không phải bản xuất trợ lý từ Rakazo."
+msgid "That isn't a bot export from Matcha bot."
+msgstr "Đó không phải bản xuất trợ lý từ Matcha bot."
 
 #: apps/mobile/lib/bots/grok-bot-import.ts
 msgid "That isn't a Grok Bot export. Choose the .zip or paste the Bot's whole reply."
@@ -17271,8 +17271,8 @@ msgid "That shortcut is unavailable. Choose another one."
 msgstr "Phím tắt đó không khả dụng. Hãy chọn phím tắt khác."
 
 #: apps/mobile/lib/api/endpoint.ts
-msgid "That URL did not look like a Rakazo server"
-msgstr "URL đó có vẻ không phải máy chủ Rakazo"
+msgid "That URL did not look like a Matcha bot server"
+msgstr "URL đó có vẻ không phải máy chủ Matcha bot"
 
 #: apps/mobile/lib/api/endpoint.ts
 msgid "That URL is missing a host"
@@ -17466,8 +17466,8 @@ msgstr "Token đăng nhập đã hết hạn hoặc bị thu hồi. Hãy kết n
 
 #: apps/mobile/app/meeting-transcript.tsx
 #: apps/web/src/pages/shell/meetings/meeting-transcript.tsx
-msgid "The transcript will be removed from Rakazo."
-msgstr "Bản ghi lời sẽ bị gỡ khỏi Rakazo."
+msgid "The transcript will be removed from Matcha bot."
+msgstr "Bản ghi lời sẽ bị gỡ khỏi Matcha bot."
 
 #: apps/mobile/app/(settings)/billing.tsx
 #: apps/web/src/components/billing/ModelCredits.tsx
@@ -17703,8 +17703,8 @@ msgstr "Email này đã có tài khoản. Hãy đăng nhập theo cách bạn t�
 
 #: apps/mobile/lib/bots/grok-bot-import.ts
 #: apps/web/src/lib/bots/agent-import-errors.ts
-msgid "This export is newer than Rakazo can read. Update Rakazo and try again."
-msgstr "Bản xuất này mới hơn mức Rakazo đọc được. Hãy cập nhật Rakazo rồi thử lại."
+msgid "This export is newer than Matcha bot can read. Update Matcha bot and try again."
+msgstr "Bản xuất này mới hơn mức Matcha bot đọc được. Hãy cập nhật Matcha bot rồi thử lại."
 
 #: apps/mobile/lib/bots/grok-bot-import.ts
 #: apps/web/src/lib/bots/agent-import-errors.ts
@@ -17929,8 +17929,8 @@ msgid "This server did not request browser authorization."
 msgstr "Máy chủ này không yêu cầu cấp quyền qua trình duyệt."
 
 #: apps/web/src/pages/routines/routine-editor/mcp-event-fields.tsx
-msgid "This server has no events Rakazo can watch"
-msgstr "Máy chủ này không có sự kiện nào Rakazo theo dõi được"
+msgid "This server has no events Matcha bot can watch"
+msgstr "Máy chủ này không có sự kiện nào Matcha bot theo dõi được"
 
 #: apps/web/src/pages/integrations/McpServersOverlay.tsx
 msgid "This server is already connected. Disconnect it first to authorize again."
@@ -17965,8 +17965,8 @@ msgstr "Không gian này có Quản lý khoá riêng. Trợ lý của nó lưu v
 
 #: apps/mobile/app/(settings)/model-connection.tsx
 #: apps/web/src/pages/model-settings/connection-controls.tsx
-msgid "This subscription sign-in is not available in Rakazo yet. Use a deployment credential or choose another provider."
-msgstr "Rakazo chưa hỗ trợ đăng nhập bằng gói đăng ký này. Hãy dùng thông tin đăng nhập của bản triển khai hoặc chọn nhà cung cấp khác."
+msgid "This subscription sign-in is not available in Matcha bot yet. Use a deployment credential or choose another provider."
+msgstr "Matcha bot chưa hỗ trợ đăng nhập bằng gói đăng ký này. Hãy dùng thông tin đăng nhập của bản triển khai hoặc chọn nhà cung cấp khác."
 
 #: apps/mobile/app/(settings)/bot-template.tsx
 msgid "This template is no longer available."
@@ -18358,8 +18358,8 @@ msgstr "Dùng thử"
 #: apps/mobile/app/(settings)/model-connection.tsx
 #: apps/mobile/app/paywall.tsx
 #: apps/web/src/components/models/StarterCreditRecoveryButton.tsx
-msgid "Try with Rakazo credits"
-msgstr "Dùng thử với tín dụng Rakazo"
+msgid "Try with Matcha bot credits"
+msgstr "Dùng thử với tín dụng Matcha bot"
 
 #: packages/i18n/src/cron.ts
 msgid "Tuesday"
@@ -18602,8 +18602,8 @@ msgid "Update progress"
 msgstr "Tiến độ cập nhật"
 
 #: apps/web/src/lib/integrations/meeting-calendar-connect.ts
-msgid "Update Rakazo to connect your calendar from the desktop app."
-msgstr "Hãy cập nhật Rakazo để kết nối lịch từ ứng dụng máy tính."
+msgid "Update Matcha bot to connect your calendar from the desktop app."
+msgstr "Hãy cập nhật Matcha bot để kết nối lịch từ ứng dụng máy tính."
 
 #: apps/mobile/lib/api/client-update.ts
 #: apps/web/src/lib/platform/client-update.ts
@@ -18766,8 +18766,8 @@ msgid "Use an account with the same email address"
 msgstr "Dùng tài khoản có cùng địa chỉ email"
 
 #: apps/mobile/app/meeting-calendar.tsx
-msgid "Use an app password made for Rakazo. Rakazo reads your upcoming meetings, and you choose which ones your bot joins."
-msgstr "Dùng mật khẩu ứng dụng tạo riêng cho Rakazo. Rakazo đọc các cuộc họp sắp tới của bạn, và bạn chọn những cuộc họp mà trợ lý của bạn tham gia."
+msgid "Use an app password made for Matcha bot. Matcha bot reads your upcoming meetings, and you choose which ones your bot joins."
+msgstr "Dùng mật khẩu ứng dụng tạo riêng cho Matcha bot. Matcha bot đọc các cuộc họp sắp tới của bạn, và bạn chọn những cuộc họp mà trợ lý của bạn tham gia."
 
 #: apps/mobile/lib/api/endpoint.ts
 msgid "Use an http or https URL"
@@ -18827,8 +18827,8 @@ msgstr "Dùng Ô nhập được bảo vệ cho mật khẩu."
 
 #: apps/mobile/app/(settings)/billing.tsx
 #: apps/web/src/components/billing/ModelCredits.tsx
-msgid "Use Rakazo credits"
-msgstr "Dùng tín dụng Rakazo"
+msgid "Use Matcha bot credits"
+msgstr "Dùng tín dụng Matcha bot"
 
 #: apps/mobile/components/settings/space-bots-model.tsx
 msgid "Use space default"
@@ -18857,8 +18857,8 @@ msgid "Use your ChatGPT or Claude subscription, add an API key, or buy AI credit
 msgstr "Dùng gói đăng ký ChatGPT hoặc Claude của bạn, thêm khoá API hoặc mua tín dụng AI."
 
 #: apps/web/src/pages/onboarding/model-step.tsx
-msgid "Use your own AI account or API key. You can also try Rakazo with free starter credits, then connect your AI or buy more credits."
-msgstr "Dùng tài khoản AI hoặc khoá API của riêng bạn. Bạn cũng có thể dùng thử Rakazo với tín dụng khởi đầu miễn phí, sau đó kết nối AI của bạn hoặc mua thêm tín dụng."
+msgid "Use your own AI account or API key. You can also try Matcha bot with free starter credits, then connect your AI or buy more credits."
+msgstr "Dùng tài khoản AI hoặc khoá API của riêng bạn. Bạn cũng có thể dùng thử Matcha bot với tín dụng khởi đầu miễn phí, sau đó kết nối AI của bạn hoặc mua thêm tín dụng."
 
 #: apps/mobile/app/(settings)/signup-survey.tsx
 #: apps/web/src/components/account/SignupSurvey.tsx
@@ -19241,8 +19241,8 @@ msgstr "Chào mừng trở lại"
 #: apps/mobile/app/(settings)/signup-survey.tsx
 #: apps/mobile/app/sign-in.tsx
 #: apps/web/src/components/account/SignupSurvey.tsx
-msgid "Welcome to Rakazo"
-msgstr "Chào mừng đến với Rakazo"
+msgid "Welcome to Matcha bot"
+msgstr "Chào mừng đến với Matcha bot"
 
 #: apps/web/src/pages/shell/create-delete-dialogs.tsx
 msgid "What about its memories?"
@@ -19254,8 +19254,8 @@ msgstr "Không gian này được dùng gì?"
 
 #: apps/mobile/app/(settings)/signup-survey.tsx
 #: apps/web/src/components/account/SignupSurvey.tsx
-msgid "What do you most want Rakazo to help with?"
-msgstr "Bạn muốn Rakazo giúp việc gì nhất?"
+msgid "What do you most want Matcha bot to help with?"
+msgstr "Bạn muốn Matcha bot giúp việc gì nhất?"
 
 #: apps/web/src/pages/shell/chat/message-cards.tsx
 msgid "What do you want me on first?"
@@ -19577,8 +19577,8 @@ msgid "You can stay signed in to up to {MAX_SIGNED_IN_ACCOUNTS} accounts. Adding
 msgstr "Bạn có thể đăng nhập cùng lúc tối đa {MAX_SIGNED_IN_ACCOUNTS} tài khoản. Thêm tài khoản khác sẽ đăng xuất tài khoản bạn lâu nhất chưa dùng."
 
 #: apps/mobile/app/paywall.tsx
-msgid "You can try Rakazo with your credits. When they run out, connect your own AI or buy more credits."
-msgstr "Bạn có thể dùng thử Rakazo với số tín dụng của mình. Khi hết, hãy kết nối AI của riêng bạn hoặc mua thêm tín dụng."
+msgid "You can try Matcha bot with your credits. When they run out, connect your own AI or buy more credits."
+msgstr "Bạn có thể dùng thử Matcha bot với số tín dụng của mình. Khi hết, hãy kết nối AI của riêng bạn hoặc mua thêm tín dụng."
 
 #: apps/web/src/components/call/VoiceChatCard.tsx
 msgid "You declined"
@@ -19755,8 +19755,8 @@ msgid "Your plan does not include this size."
 msgstr "Gói của bạn không bao gồm kích thước này."
 
 #: apps/web/src/pages/onboarding/model-step.tsx
-msgid "Your plan requires your own AI. Rakazo credits are billed immediately and your current plan won’t renew."
-msgstr "Gói của bạn yêu cầu AI của riêng bạn. Tín dụng Rakazo sẽ được tính phí ngay lập tức và gói hiện tại của bạn sẽ không được gia hạn."
+msgid "Your plan requires your own AI. Matcha bot credits are billed immediately and your current plan won’t renew."
+msgstr "Gói của bạn yêu cầu AI của riêng bạn. Tín dụng Matcha bot sẽ được tính phí ngay lập tức và gói hiện tại của bạn sẽ không được gia hạn."
 
 #: apps/mobile/components/bots/bot-context-cards.tsx
 #: apps/web/src/pages/space/KnowledgeSection.tsx

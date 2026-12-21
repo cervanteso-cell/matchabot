@@ -64,7 +64,7 @@ export type McpServerDraft = {
   envRows: EnvRow[];
 };
 
-/** How an env value asks Rakazo to inject the granted OAuth access token. */
+/** How an env value asks Matcha bot to inject the granted OAuth access token. */
 const oauthEnvReference = "{{oauth.access_token}}";
 
 let nextEnvRowId = 0;
@@ -383,7 +383,7 @@ export function McpServerForm({
             />
             {draft.catalogNote !== undefined ? (
               <FieldDescription>
-                <Trans>Not reviewed by Rakazo. Only add it if you trust this address.</Trans>{" "}
+                <Trans>Not reviewed by Matcha bot. Only add it if you trust this address.</Trans>{" "}
                 {draft.catalogNote}
               </FieldDescription>
             ) : null}

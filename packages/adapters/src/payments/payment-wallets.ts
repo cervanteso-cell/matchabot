@@ -308,7 +308,7 @@ export async function connectPaymentWallet(
   const provider = deps.paymentWallet;
   if (!provider) throw new Error("No payment wallet is configured");
   const start = await provider.beginConnect(
-    { clientName: "Rakazo" },
+    { clientName: "Matcha bot" },
     providerContext(actor, "connect"),
   );
   const url = WalletVerificationUrlSchema.safeParse(start.verificationUrl);

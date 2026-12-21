@@ -157,8 +157,8 @@ async function startSession(api: DigitalOceanApi, size: ComputerSize | undefined
 }
 
 function sandboxConfig(sandboxSize: string) {
-  // Rakazo's own idle sleep pauses computers: DigitalOcean's would also pause one Rakazo keeps
-  // awake, since nothing Rakazo does to keep a computer awake counts as activity there.
+  // Matcha bot's own idle sleep pauses computers: DigitalOcean's would also pause one Matcha bot keeps
+  // awake, since nothing Matcha bot does to keep a computer awake counts as activity there.
   const spec = ["harness: none", `size: ${sandboxSize}`, "keep_warm: true"].join("\n");
   const name = `rakazo-computer-${createHash("sha256").update(spec).digest("hex").slice(0, 16)}`;
   return { name, manifest: `name: ${name}\n${spec}\n` };

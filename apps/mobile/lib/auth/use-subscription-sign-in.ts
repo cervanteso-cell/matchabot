@@ -66,7 +66,7 @@ export function useSubscriptionSignIn({
   const oauthLoginIdRef = useRef<string | null>(null);
   const oauthCodeSubmittingRef = useRef(false);
   const openingLoginIdRef = useRef<string | null>(null);
-  // The sign-in whose page is open in a sheet below Rakazo; copying its code must not reopen it.
+  // The sign-in whose page is open in a sheet below Matcha bot; copying its code must not reopen it.
   const [sheetLoginId, setSheetLoginId] = useState<string | null>(null);
   const sheetLoginIdRef = useRef<string | null>(null);
   const showSheet = (loginId: string | null) => {
@@ -95,7 +95,7 @@ export function useSubscriptionSignIn({
     clearFeedback();
     let error = t`Could not copy the code. Try again.`;
     try {
-      // Finish copying while Rakazo is still in the foreground, before switching apps.
+      // Finish copying while Matcha bot is still in the foreground, before switching apps.
       if (login.mode === "device-code") {
         const copied = await Clipboard.setStringAsync(login.userCode);
         if (oauthLoginIdRef.current !== loginId) return;

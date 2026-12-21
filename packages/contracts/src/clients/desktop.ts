@@ -307,7 +307,7 @@ export interface RakazoDesktop {
   };
   /** Absent on older desktop releases. */
   server?: {
-    /** Opens the desktop setup window to pick another Rakazo server. */
+    /** Opens the desktop setup window to pick another Matcha bot server. */
     change: () => Promise<void>;
     /** Origins of the other servers this app has used, most recent first. Absent on older releases. */
     saved?: () => Promise<string[]>;
@@ -386,7 +386,7 @@ export interface RakazoDesktop {
   };
   /**
    * Single sign-on through the user's browser, where an identity provider's passkey prompt can
-   * complete: the in-app popup cannot serve a passkey for a domain other than Rakazo's own.
+   * complete: the in-app popup cannot serve a passkey for a domain other than Matcha bot's own.
    * Absent when the app is not the default handler for rakazo:// links.
    */
   sso?: {
@@ -407,7 +407,7 @@ export interface RakazoDesktop {
 }
 
 /**
- * How the desktop app was pointed at a Rakazo server during first-run setup.
+ * How the desktop app was pointed at a Matcha bot server during first-run setup.
  * `new` is the Docker Compose stack this app installs and runs on the same computer.
  */
 export type DesktopInstanceMode = "new" | "existing";
@@ -421,7 +421,7 @@ export interface DesktopSetup {
 
 export interface DesktopSetupState {
   defaultLocalUrl: string;
-  /** Hosted Rakazo origin, saved as an `existing` server when chosen. */
+  /** Hosted Matcha bot origin, saved as an `existing` server when chosen. */
   cloudUrl: string;
   saved: DesktopSetup | null;
   /** Present when a saved or newly selected server could not be reopened. */

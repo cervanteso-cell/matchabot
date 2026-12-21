@@ -202,7 +202,7 @@ export function makeTurnCache(
   };
 }
 
-export const COMPACTED_LEAD = "Rakazo-owned compacted context through message sequence ";
+export const COMPACTED_LEAD = "Matcha bot-owned compacted context through message sequence ";
 
 export function turnHistorySignals(history: AgentRunRequest["history"]) {
   const notes = history.filter((m) => !m.id && m.role === "user");

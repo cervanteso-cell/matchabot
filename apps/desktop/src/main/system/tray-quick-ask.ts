@@ -186,7 +186,7 @@ export function registerDesktopTrayQuickAsk(
               : []),
           ]
         : []),
-      { label: t("Open Rakazo"), click: () => reveal(false) },
+      { label: t("Open Matcha bot"), click: () => reveal(false) },
       ...(isMac
         ? [
             {
@@ -304,7 +304,7 @@ export function registerDesktopTrayQuickAsk(
           tray?.destroy();
           tray = undefined;
         });
-        tray.setToolTip("Rakazo");
+        tray.setToolTip("Matcha bot");
         if (isMac) updateUnreadTitle();
         refreshMenu();
       })(),
