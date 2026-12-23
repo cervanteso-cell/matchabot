@@ -87,12 +87,15 @@ export function ChatHeader({
               />
             </AvatarDownloadMenu>
           ) : null}
-          <span className="min-w-0">
-            <span className="block truncate text-body-lg font-medium text-foreground" dir="auto">
+          <span className="flex min-w-0 items-baseline gap-2">
+            <span className="truncate text-body-lg font-medium text-foreground" dir="auto">
               {inGroup
                 ? (activeGroup?.name ?? activeSnapshot?.groupName ?? t`Group`)
                 : active?.name}
             </span>
+            {!inGroup && activeSnapshot?.contextUsage ? (
+              <ContextUsage usage={activeSnapshot.contextUsage} />
+            ) : null}
           </span>
         </Button>
       ) : (
@@ -130,6 +133,23 @@ export function ChatHeader({
         </Suspense>
       ) : null}
     </div>
+  );
+}
+
+function ContextUsage({ usage }: { usage: NonNullable<ThreadSnapshot["contextUsage"]> }) {
+  const { t, i18n } = useLingui();
+  const counts = new Intl.NumberFormat(i18n.locale || undefined);
+  const used = counts.format(usage.promptTokens);
+  const limit = counts.format(usage.contextWindow);
+  return (
+    <span
+      data-testid="chat-context-usage"
+      className="shrink-0 text-caption text-muted-foreground"
+      role="img"
+      aria-label={t`Context ${used} of ${limit}`}
+    >
+      {used} / {limit}
+    </span>
   );
 }
 

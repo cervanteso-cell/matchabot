@@ -1,9 +1,9 @@
 import { useLingui } from "@lingui/react/macro";
-import type { SpaceBot } from "@rakazo/contracts";
+import type { SpaceBot, ThreadSnapshot } from "@rakazo/contracts";
 import { displayName as safeDisplayName } from "@rakazo/core";
 import { useNavigation, useRouter } from "expo-router";
 import { useSyncExternalStore } from "react";
-import { Pressable } from "react-native";
+import { Pressable, Text } from "react-native";
 import type { MobileBot, MobileGroup } from "../../../lib/api/mobile-types";
 import { AvatarScreenFocus } from "../../../lib/bots/avatar-life";
 import { useThemedStyles } from "../../../lib/native/native";
@@ -27,6 +27,8 @@ export type ChatTitle = {
   opens: ChatTitleRoute | null;
   /** A group's members, in order, for its title. */
   members?: MobileGroup["members"];
+  /** Last stored Gemma prompt against the context limit. Absent for every other chat. */
+  contextUsage?: ThreadSnapshot["contextUsage"];
 };
 
 /** The route params a chat screen opens with. */
@@ -74,7 +76,7 @@ export function ChatHeaderTitle({
   routeKey: string;
   params: ChatTitleParams;
 }) {
-  const { t } = useLingui();
+  const { t, i18n } = useLingui();
   const router = useRouter();
   // The native header is mounted beside the screen, outside the stack's AvatarScreenFocus, so its
   // avatar takes the route's focus from here and stops when another screen covers the chat.
@@ -118,7 +120,33 @@ export function ChatHeaderTitle({
         ) : null}
         {inGroup ? <GroupSeats members={members ?? []} size={CHAT_TITLE_AVATAR_SIZE} /> : null}
         <ChatTitleLabel label={label} placeholder={!title.name} style={styles.title} />
+        {!inGroup && title.contextUsage ? (
+          <ContextUsage usage={title.contextUsage} locale={i18n.locale} />
+        ) : null}
       </GlassSurface>
     </Pressable>
+  );
+}
+
+function ContextUsage({
+  usage,
+  locale,
+}: {
+  usage: NonNullable<ThreadSnapshot["contextUsage"]>;
+  locale: string;
+}) {
+  const { t } = useLingui();
+  const styles = useThemedStyles(createThreadHeaderStyles);
+  const counts = new Intl.NumberFormat(locale || undefined);
+  const used = counts.format(usage.promptTokens);
+  const limit = counts.format(usage.contextWindow);
+  return (
+    <Text
+      accessibilityLabel={t`Context ${used} of ${limit}`}
+      numberOfLines={1}
+      style={styles.contextUsage}
+    >
+      {used} / {limit}
+    </Text>
   );
 }

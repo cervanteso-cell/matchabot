@@ -10,7 +10,7 @@ export function createThreadHeaderStyles() {
       flexDirection: "row",
       alignItems: "center",
       gap: 8,
-      maxWidth: 220,
+      maxWidth: 260,
       minHeight: HEADER_CONTROL_SIZE,
       paddingStart: 14,
       paddingEnd: 10,
@@ -24,6 +24,10 @@ export function createThreadHeaderStyles() {
       flexShrink: 1,
       ...typeScale.cardTitle,
       color: tokens.foreground,
+    },
+    contextUsage: {
+      ...typeScale.footnote,
+      color: tokens.mutedForeground,
     },
     headerActions: {
       flexDirection: "row",

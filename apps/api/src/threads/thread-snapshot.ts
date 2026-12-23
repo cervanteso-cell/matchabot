@@ -1,3 +1,4 @@
+import type { SecretStore } from "@rakazo/adapter-kit";
 import type { ThreadSnapshot } from "@rakazo/contracts";
 import {
   ACTIVE_RUN_STATUSES,
@@ -17,6 +18,7 @@ import {
 } from "@rakazo/db";
 import { resolveComputerWork, toComputerStatus } from "../computers/computer-status.js";
 import { THREAD_INITIAL_PAGE_SIZE } from "../routes/shared.js";
+import { gemmaContextUsage } from "./gemma-context-usage.js";
 import { loadMessagePage } from "./thread-message-pages.js";
 import { findRetryableReplySource } from "./thread-retry.js";
 import type { ThreadTarget } from "./thread-target.js";
@@ -52,7 +54,7 @@ function loadLiveEvents(tx: Prisma.TransactionClient, threadId: string, runs: { 
 }
 
 export async function threadSnapshot(
-  deps: { prisma: PrismaClient },
+  deps: { prisma: PrismaClient; secrets?: Pick<SecretStore, "load"> },
   target: ThreadTarget,
   viewerId?: string,
 ): Promise<ThreadSnapshot> {
@@ -160,7 +162,7 @@ export async function threadSnapshot(
       },
       { timeout: 15_000, maxWait: 5_000 },
     );
-    return {
+    const snapshot: ThreadSnapshot = {
       botId: target.botId,
       threadId: target.threadId,
       cursor: core.last?.seq ?? -1,
@@ -170,6 +172,16 @@ export async function threadSnapshot(
       activeRuns: core.activeRuns.map(mapRun),
       computer: toComputerStatus(target.botId, core.computer, core.work, core.shared, viewerId),
     };
+    if (viewerId && target.bot.spaceId) {
+      const contextUsage = await gemmaContextUsage(
+        deps,
+        { userId: viewerId, spaceId: target.bot.spaceId },
+        target.bot,
+        target.threadId,
+      );
+      if (contextUsage) snapshot.contextUsage = contextUsage;
+    }
+    return snapshot;
   }
 
   const core = await deps.prisma.$transaction(

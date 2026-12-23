@@ -679,7 +679,8 @@ describe("thread foreground subscription", () => {
       expect(reduceThreadSnapshot).not.toHaveBeenCalled();
       expect(commitSnap).not.toHaveBeenCalled();
       expect(snapRef.current).toBe(snapshot);
-      expect(refresh).toHaveBeenCalledOnce();
+      await act(async () => {});
+      expect(refresh).toHaveBeenCalledTimes(2);
     } finally {
       act(() => root.unmount());
     }

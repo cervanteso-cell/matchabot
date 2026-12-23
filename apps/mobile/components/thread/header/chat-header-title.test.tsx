@@ -12,6 +12,8 @@ import { ChatHeaderTitle, publishChatTitle } from "./chat-header-title";
 
 const push = vi.hoisted(() => vi.fn());
 vi.mock("react-native", () => ({
+  Text: ({ children, accessibilityLabel }: { children?: ReactNode; accessibilityLabel?: string }) =>
+    createElement("span", { "aria-label": accessibilityLabel }, children),
   Pressable: ({
     children,
     disabled,
@@ -152,6 +154,31 @@ it("uses the same safe fallback as the visible title for an opaque name", () => 
   render({ groupId: "group-opaque", name: "__opaque_fixture__" });
   expect(name()?.textContent).toBe("Group");
   expect(button().getAttribute("aria-label")).toBe("Group");
+});
+
+it("shows the last Gemma prompt against the context limit", () => {
+  render({ botId: "bot-1", name: "Helper" });
+  act(() => {
+    publishChatTitle("thread-1", {
+      bot: helper,
+      status: helper.status,
+      composing: false,
+      name: "Helper",
+      opens: { pathname: "/bot-profile", params: { botId: "bot-1", name: "Helper" } },
+      contextUsage: { promptTokens: 12000, contextWindow: 147456 },
+    });
+  });
+  const usage = container.querySelector('[aria-label="Context 12,000 of 147,456"]');
+  expect(usage?.textContent).toBe("12,000 / 147,456");
+  act(() => {
+    publishChatTitle("thread-1", {
+      bot: helper,
+      status: helper.status,
+      composing: false,
+      name: "Helper",
+      opens: null,
+    });
+  });
 });
 
 it("shows what the open chat publishes, in the same title", () => {

@@ -35,6 +35,7 @@ export function useThreadHeader({
   currentBotStatus,
   canManageAccess,
   composingBots,
+  contextUsage,
   onCleared,
   pinnedPages,
   onShowPins,
@@ -55,6 +56,8 @@ export function useThreadHeader({
   canManageAccess?: boolean;
   /** Bots writing reply text right now, comma-separated. */
   composingBots: string;
+  /** Last stored Gemma prompt against the context limit, when this chat has one. */
+  contextUsage?: ChatTitle["contextUsage"];
   /** Runs once the server has cleared the conversation, from the bot's profile. */
   onCleared: () => void;
   pinnedPages?: readonly { id: string; title: string }[];
@@ -119,6 +122,7 @@ export function useThreadHeader({
         composing: titleComposing,
         name: titleName,
         members: groupMembers,
+        contextUsage,
         // The title opens the bot's profile in a one-to-one chat, the group's settings in a group.
         opens: chatTitleRoute({ groupId, botId, name: titleName, readOnly }),
       }),
@@ -132,6 +136,7 @@ export function useThreadHeader({
       titleComposing,
       titleName,
       groupMembers,
+      contextUsage,
     ],
   );
 
