@@ -598,8 +598,13 @@ export function useThreadSync({
             void sidebarRefresh.invalidate().catch(() => undefined);
           }
         }
-        if (needsThreadSnapshotAfterEvent(event) || event.type === "skill.teaching.stopped") {
+        if (
+          needsThreadSnapshotAfterEvent(event) ||
+          event.type === "skill.teaching.stopped" ||
+          event.type === "bot.updated"
+        ) {
           // waiting_input: reconcile ask cards if a stale post-send refresh raced SSE.
+          // bot.updated: the conversation model may have changed, which shows or hides context usage.
           void bestEffort("refresh thread snapshot", snapshotRefresh.invalidate());
         } else if (
           event.type === "computer.status" &&

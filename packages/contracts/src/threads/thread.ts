@@ -67,5 +67,12 @@ export const ThreadSnapshotSchema = z.object({
   /** Group event delivery can lag the run's end, including after a success cleared the banner. */
   latestTerminal: RunSchema.pick({ id: true, createdAt: true, completedAt: true }).optional(),
   computer: ComputerStatusSchema.optional(),
+  /** Last stored Gemma prompt against that model's context limit. Absent for every other chat. */
+  contextUsage: z
+    .object({
+      promptTokens: z.number().int().nonnegative(),
+      contextWindow: z.number().int().positive(),
+    })
+    .optional(),
 });
 export type ThreadSnapshot = z.infer<typeof ThreadSnapshotSchema>;

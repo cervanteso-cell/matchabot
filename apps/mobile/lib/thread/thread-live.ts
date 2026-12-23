@@ -350,6 +350,8 @@ export function useThreadLiveSubscription({
               }
               if (event.type === "bot.updated") {
                 void refreshMentionBots();
+                // The conversation model may have changed, which shows or hides context usage.
+                void bestEffort("refresh thread snapshot", snapshotRefresh.invalidate());
               }
               if (
                 event.type === "thread.message.created" &&

@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 
-import type { BillingStatus, Bot } from "@rakazo/contracts";
+import type { BillingStatus, Bot, ThreadSnapshot } from "@rakazo/contracts";
 import { BOT_COLORS } from "@rakazo/contracts";
 import type * as UiWeb from "@rakazo/ui-web";
 import type { ComponentProps, ReactNode } from "react";
@@ -62,7 +62,13 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-function renderHeader({ inGroup = false } = {}) {
+function renderHeader({
+  inGroup = false,
+  snapshot = null,
+}: {
+  inGroup?: boolean;
+  snapshot?: ThreadSnapshot | null;
+} = {}) {
   act(() =>
     root.render(
       <MemoryRouter>
@@ -72,7 +78,7 @@ function renderHeader({ inGroup = false } = {}) {
             inGroup ? undefined : ({ id: "bot-1", name: "Helper", color: BOT_COLORS[0] } as Bot)
           }
           activeGroup={undefined}
-          activeSnapshot={null}
+          activeSnapshot={snapshot}
           panelOpen={false}
           onOpenNavigation={() => undefined}
           onTogglePanel={() => undefined}
@@ -93,6 +99,27 @@ it("clears the macOS traffic lights beside Open navigation on a narrow desktop w
   delete window.rakazoDesktop;
   renderHeader();
   expect(container.querySelector(".app-drag")).toBeNull();
+});
+
+it("shows the last Gemma prompt against the context limit", () => {
+  renderHeader({
+    snapshot: {
+      threadId: "thread-1",
+      cursor: 0,
+      messages: [],
+      olderCursor: null,
+      run: null,
+      contextUsage: { promptTokens: 12000, contextWindow: 147456 },
+    },
+  });
+  const usage = container.querySelector('[data-testid="chat-context-usage"]');
+  expect(usage?.textContent).toBe("12,000 / 147,456");
+  expect(usage?.getAttribute("aria-label")).toBe("Context 12,000 of 147,456");
+});
+
+it("hides context usage when the snapshot has none", () => {
+  renderHeader();
+  expect(container.querySelector('[data-testid="chat-context-usage"]')).toBeNull();
 });
 
 it("shows no gift when the account cannot invite", () => {

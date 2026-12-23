@@ -259,6 +259,46 @@ it.each([
   },
 );
 
+it("reads the chat snapshot again when the bot is updated", async () => {
+  vi.stubGlobal("IS_REACT_ACT_ENVIRONMENT", true);
+  const snapshot = {
+    threadId: "thread-1",
+    botId: "bot-1",
+    cursor: 1,
+    messages: [],
+    run: null,
+  } as unknown as ThreadSnapshot;
+  const refreshed = { ...snapshot, cursor: 2 };
+  const get = vi.fn(async () => refreshed);
+  const commitSnapshot = vi.fn();
+  const input = syncInput({ inGroup: false, get, commitSnapshot });
+  function Probe() {
+    useThreadSync(input);
+    return null;
+  }
+  const root = createRoot(document.createElement("div"));
+  await act(async () => root.render(createElement(Probe)));
+  const subscription = vi.mocked(runThreadSubscription).mock.calls[0]![0];
+  await act(async () => {
+    subscription.onEvent(
+      {
+        id: "event-2",
+        type: "bot.updated",
+        threadId: snapshot.threadId,
+        spaceId: "space-1",
+        botId: "bot-1",
+        seq: 2,
+        createdAt: "2026-01-01T00:00:00.000Z",
+        payload: { botId: "bot-1" },
+      },
+      snapshot,
+    );
+  });
+  expect(get).toHaveBeenCalled();
+  expect(commitSnapshot).toHaveBeenCalledWith(refreshed);
+  act(() => root.unmount());
+});
+
 it.each([false, true])(
   "refreshes a group computer unless this tab initiated it: %s",
   async (own) => {

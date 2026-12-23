@@ -586,6 +586,7 @@ export function Thread({ sessionEpoch, userId }: { sessionEpoch: number; userId:
     currentBotStatus,
     canManageAccess: currentBot?.canManageAccess,
     composingBots,
+    contextUsage: inGroup ? undefined : snap?.contextUsage,
     pinnedPages: pins.pages,
     onShowPins: pins.show,
     onShowCart: cart.show,

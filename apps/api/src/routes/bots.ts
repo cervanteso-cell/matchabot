@@ -478,7 +478,8 @@ export function botsRoutes(ctx: RouterContext) {
             input.speakInInternalMeetings !== undefined ||
             input.speakInExternalMeetings !== undefined ||
             input.replyMode !== undefined ||
-            modeChange,
+            modeChange ||
+            Boolean(modelPatch),
           expectedInstructions: input.expectedInstructions,
           expectedModel,
           expectedSettings: {
