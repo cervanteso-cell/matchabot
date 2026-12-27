@@ -122,7 +122,7 @@ export function AuthPage({
     navigate,
     setupClosed,
   ]);
-  const showAccountSwitch = mode !== "in" || reset?.registrationOpen !== false;
+  const showAccountSwitch = false;
   const resetUnavailable =
     mode === "forgot" && Boolean(reset && (!reset.passwordReset || !reset.resetUrl));
   const capabilityError = flow.capabilities.status === "failed";
@@ -177,7 +177,7 @@ export function AuthPage({
   // visit lands there, but never after the provider sent back an error. Desktop keeps the click,
   // as its sign-in opens a window.
   const onlyProvider =
-    (mode === "in" || (mode === "up" && reset?.registrationOpen !== false)) &&
+    mode === "in" &&
     reset &&
     !reset.passwordAuth &&
     providers.length === 1 &&
@@ -513,7 +513,7 @@ export function AuthPage({
     );
   }
 
-  if (!sent && mode === "up" && reset?.registrationOpen === false) {
+  if (!sent && mode === "up") {
     return <Navigate to={`/sign-in${nextQuery}`} replace />;
   }
 

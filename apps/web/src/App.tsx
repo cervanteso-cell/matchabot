@@ -535,7 +535,7 @@ function SessionApp() {
                     <Navigate
                       to={
                         pathname === "/app" && searchParams.has("plans")
-                          ? `${hasSignedInBefore() ? "/sign-in" : "/sign-up"}?next=${encodeURIComponent(pathname + search)}`
+                          ? `/sign-in?next=${encodeURIComponent(pathname + search)}`
                           : `/sign-in?next=${encodeURIComponent(
                               // A team-chat conversation's page keeps the Space it is in.
                               pathname.startsWith(CONVERSATION_ASKS_PREFIX)
@@ -604,12 +604,11 @@ function DefaultAuthRedirect({
     if (returning) return;
     let active = true;
     void fetchAuthCapabilities().then(
-      (capabilities) => {
-        if (active) setRegistrationClosed(capabilities.registrationOpen === false);
+      () => {
+        if (active) setRegistrationClosed(true);
       },
       () => {
-        // Keep the usual destination so the auth page can retry its capabilities lookup.
-        if (active) setRegistrationClosed(false);
+        if (active) setRegistrationClosed(true);
       },
     );
     return () => {

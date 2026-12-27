@@ -13,7 +13,6 @@ import {
   subscribeSessionGeneration,
 } from "../api/session";
 import { explicitSignInRoute } from "../auth/auth-routing";
-import { hasSignedInBefore } from "../auth/returning-user";
 import { useAppForeground } from "../platform/app-foreground";
 import { formRead, queryClient, rpcQuery } from "../query/query";
 import { forgetReferrals, rememberReferral } from "./referral";
@@ -30,7 +29,7 @@ export function useAppAccess() {
       queryFn: async (context) => {
         const token = await settledSessionSnapshot();
         if (!token.ok) throw new Error("Session unavailable");
-        if (!token.value) return (await hasSignedInBefore()) ? "sign-in" : "sign-up";
+        if (!token.value) return "sign-in";
         return (await me.queryFn(context)).billingEnabled ? "billing" : "self-hosted";
       },
     },

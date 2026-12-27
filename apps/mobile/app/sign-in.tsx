@@ -756,7 +756,7 @@ export default function SignIn() {
                             accessibilityRole="button"
                             hitSlop={8}
                             onPress={() => {
-                              dispatch({ type: "switchMode", mode: mode === "in" ? "up" : "in" });
+                              dispatch({ type: "switchMode", mode: "in" });
                               setError(null);
                             }}
                             style={{ marginLeft: 5 }}
