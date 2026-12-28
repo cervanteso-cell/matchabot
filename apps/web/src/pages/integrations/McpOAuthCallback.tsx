@@ -103,7 +103,7 @@ export function McpOAuthCallbackPage() {
             className="mt-5"
             onClick={() => (appReturn ? window.location.assign(appReturn) : navigate("/app"))}
           >
-            <Trans>Return to Rakazo</Trans>
+            <Trans>Return to Matcha bot</Trans>
           </Button>
         ) : (
           <p className="mt-2 text-body text-muted-foreground">

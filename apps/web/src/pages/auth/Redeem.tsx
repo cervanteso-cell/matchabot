@@ -66,7 +66,7 @@ export function RedeemPage() {
         }}
       >
         <Button type="submit" size="xl" className={submitClass}>
-          <Trans>Open Rakazo</Trans>
+          <Trans>Open Matcha bot</Trans>
         </Button>
       </AuthFrame>
     );

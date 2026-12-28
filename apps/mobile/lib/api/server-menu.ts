@@ -86,7 +86,7 @@ type InboxAccount = Pick<ParkedAccount, "apiBase" | "email">;
 
 export function inboxAccountTitle(account: InboxAccount, accounts: readonly InboxAccount[]) {
   const server =
-    account.apiBase === defaultServer.apiBase ? "Rakazo" : displaySavedServer(account.apiBase);
+    account.apiBase === defaultServer.apiBase ? "Matcha bot" : displaySavedServer(account.apiBase);
   const email =
     account.email &&
     accounts.some((other) => other.apiBase === account.apiBase && other.email !== account.email)

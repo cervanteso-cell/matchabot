@@ -101,7 +101,7 @@ export type PointHost = {
 function refusalMessage(reason: Refusal, platform: NodeJS.Platform): string | null {
   switch (reason) {
     case "own":
-      return t("Point and Ask works in other apps. Move Rakazo out of the way.");
+      return t("Point and Ask works in other apps. Move Matcha bot out of the way.");
     case "protected":
       return t("Password fields can't be picked.");
     case "private":
@@ -115,7 +115,7 @@ function refusalMessage(reason: Refusal, platform: NodeJS.Platform): string | nu
       return t("Can't read this part of the screen.");
     case "denied":
       return platform === "darwin"
-        ? t("To pick, allow Rakazo in System Settings > Privacy & Security > Accessibility.")
+        ? t("To pick, allow Matcha bot in System Settings > Privacy & Security > Accessibility.")
         : t("Turn on accessibility support to pick.");
     case "unsupported":
       return t("Picking isn't available on this desktop. Press Enter to ask without picking.");
@@ -380,7 +380,7 @@ export function createPointController(host: PointHost) {
         hover: live((outcome) => {
           if (launch !== "pointer") onHover(outcome);
           else if (outcome && outcome.kind !== "target") {
-            // Start listening without reading Rakazo or guessing which window is underneath.
+            // Start listening without reading Matcha bot or guessing which window is underneath.
             if (outcome.kind === "none" || outcome.reason === "own") return session?.compose();
             showNotice(refusalMessage(outcome.reason, platform));
             noticeTimer = setTimeout(
@@ -676,7 +676,7 @@ export function createPointController(host: PointHost) {
       showNotice(
         result.reason === "screen"
           ? t(
-              "To pick a region, allow Rakazo in System Settings > Privacy & Security > Screen Recording.",
+              "To pick a region, allow Matcha bot in System Settings > Privacy & Security > Screen Recording.",
             )
           : refusalMessage(result.reason, platform),
         4_000,

@@ -122,7 +122,7 @@ export function AuthPage({
     navigate,
     setupClosed,
   ]);
-  const showAccountSwitch = mode !== "in" || reset?.registrationOpen !== false;
+  const showAccountSwitch = false;
   const resetUnavailable =
     mode === "forgot" && Boolean(reset && (!reset.passwordReset || !reset.resetUrl));
   const capabilityError = flow.capabilities.status === "failed";
@@ -147,7 +147,7 @@ export function AuthPage({
     ) : presented && mode === "in" ? (
       <Trans>Welcome back</Trans>
     ) : mode === "in" ? (
-      <Trans>Sign in to Rakazo</Trans>
+      <Trans>Sign in to Matcha bot</Trans>
     ) : mode === "up" ? (
       <Trans>Create your account</Trans>
     ) : (
@@ -177,7 +177,7 @@ export function AuthPage({
   // visit lands there, but never after the provider sent back an error. Desktop keeps the click,
   // as its sign-in opens a window.
   const onlyProvider =
-    (mode === "in" || (mode === "up" && reset?.registrationOpen !== false)) &&
+    mode === "in" &&
     reset &&
     !reset.passwordAuth &&
     providers.length === 1 &&
@@ -455,7 +455,7 @@ export function AuthPage({
       </p>
     ) : null;
     return (
-      <AuthFrame title={<Trans>Set up Rakazo</Trans>} onSubmit={submit}>
+      <AuthFrame title={<Trans>Set up Matcha bot</Trans>} onSubmit={submit}>
         {setupToken ? (
           <>
             <FieldGroup>
@@ -514,7 +514,7 @@ export function AuthPage({
     );
   }
 
-  if (!sent && mode === "up" && reset?.registrationOpen === false) {
+  if (!sent && mode === "up") {
     return <Navigate to={`/sign-in${nextQuery}`} replace />;
   }
 

@@ -389,15 +389,15 @@ export default function SignIn() {
                   {resetSent || codeStep
                     ? t`Check your email`
                     : chooser
-                      ? t`Welcome to Rakazo`
+                      ? t`Welcome to Matcha bot`
                       : presented && mode === "in"
                         ? t`Welcome back`
                         : presented && mode === "up"
                           ? t`Create your account`
                           : mode === "in"
-                            ? t`Sign in to Rakazo`
+                            ? t`Sign in to Matcha bot`
                             : mode === "up"
-                              ? t`Sign up for Rakazo`
+                              ? t`Sign up for Matcha bot`
                               : t`Reset your password`}
                 </Text>
                 {chooser ? (
@@ -756,7 +756,7 @@ export default function SignIn() {
                             accessibilityRole="button"
                             hitSlop={8}
                             onPress={() => {
-                              dispatch({ type: "switchMode", mode: mode === "in" ? "up" : "in" });
+                              dispatch({ type: "switchMode", mode: "in" });
                               setError(null);
                             }}
                             style={{ marginLeft: 5 }}

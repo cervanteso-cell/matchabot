@@ -236,7 +236,7 @@ export class AppleContainerSandboxProvider extends ImageComputerSandbox {
     const record = await this.inspect(name, context.signal);
     if (record?.status?.state !== "running") return false;
     if (!waitsForFirewall(record)) return true;
-    // One started outside Rakazo, or by a start that was cut short, has no firewall yet.
+    // One started outside Matcha bot, or by a start that was cut short, has no firewall yet.
     const probe = `[ -e ${FIREWALL_READY} ] && echo ready || echo waiting`;
     const { stdout } = await this.cliRun(
       ["exec", "--workdir", "/", name, "/bin/sh", "-c", probe],

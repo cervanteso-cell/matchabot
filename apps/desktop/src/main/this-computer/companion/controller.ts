@@ -21,7 +21,7 @@ export async function createHost(resourcesPath: string): Promise<Host | null> {
   if (!bundle?.download || !/^\d+\.\d+\.\d+$/.test(bundle.version)) return null;
   const user = userInfo();
   if (user.uid === 0) return null;
-  const dir = stackDir(path.join(user.homedir, "Library", "Application Support", "Rakazo"));
+  const dir = stackDir(path.join(user.homedir, "Library", "Application Support", "Matcha bot"));
   if (stackExists(dir, existsSync).dockerStack && !existsSync(path.join(dir, DOCKER_IMPORTED)))
     return null;
   // An older Electron host may predate the directory lock. Never reclaim a

@@ -28,7 +28,7 @@ function checkToken(token: string) {
 
 async function client(token: string) {
   const { createClient } = await import("@1password/sdk");
-  return createClient({ auth: token, integrationName: "Rakazo", integrationVersion: "1.0.0" });
+  return createClient({ auth: token, integrationName: "Matcha bot", integrationVersion: "1.0.0" });
 }
 
 type Login = Pick<

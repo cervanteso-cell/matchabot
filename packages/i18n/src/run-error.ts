@@ -68,10 +68,10 @@ export const translateRunError: RunErrorTranslator = (message, values) => {
         message: "Your model provider signed you out. Sign in again to keep using it.",
         values,
       });
-    case "Connect your own API key in Models or choose Rakazo credits in Billing.":
+    case "Connect your own API key in Models or choose Matcha bot credits in Billing.":
       return i18n._({
-        id: "Connect your own API key in Models or choose Rakazo credits in Billing.",
-        message: "Connect your own API key in Models or choose Rakazo credits in Billing.",
+        id: "Connect your own API key in Models or choose Matcha bot credits in Billing.",
+        message: "Connect your own API key in Models or choose Matcha bot credits in Billing.",
         values,
       });
     case "The model provider returned an error.":

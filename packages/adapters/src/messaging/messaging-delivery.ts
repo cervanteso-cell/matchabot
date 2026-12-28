@@ -638,7 +638,7 @@ export class MessagingDelivery extends MessagingOutboundQueue {
           : this.teamChatReplyText(reply, run, provider, quiet)
         : ambient || isBusinessChat
           ? ""
-          : `${run.bot.name} could not complete that request. Open Rakazo for details.`;
+          : `${run.bot.name} could not complete that request. Open Matcha bot for details.`;
     const recorded = await this.deps.prisma.$transaction(async (tx) => {
       const claimed = await tx.externalMessage.updateMany({
         where: { id: message.id, status: "running" },
@@ -684,7 +684,7 @@ export class MessagingDelivery extends MessagingOutboundQueue {
     const message = run.externalMessage;
     const conversation = message.externalConversation;
     // External contacts in a Telegram Business chat must never see internal
-    // owner approval prompts or Rakazo app URLs; those stay in the app.
+    // owner approval prompts or Matcha bot app URLs; those stay in the app.
     if (isTelegramBusinessConversation(conversation.conversationId)) return undefined;
     const outbound = this.platformFor(conversation.provider)?.outbound;
     const threadId = resolveMessagingThreadId(conversation.conversationId, message.replyThreadId);
@@ -755,7 +755,7 @@ export class MessagingDelivery extends MessagingOutboundQueue {
       run.status === "failed"
         ? isBusinessChat
           ? ""
-          : `${run.bot.name} could not complete the delegated request. Open Rakazo for details.`
+          : `${run.bot.name} could not complete the delegated request. Open Matcha bot for details.`
         : this.teamChatReplyText(reply, run, origin.externalConversation.provider, true);
     const files = await this.teamChatFiles(reply, origin.externalConversation.provider);
     if (!body && files.length === 0) return undefined;

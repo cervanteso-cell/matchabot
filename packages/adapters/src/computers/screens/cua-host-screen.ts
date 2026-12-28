@@ -314,7 +314,7 @@ export function createCuaHostScreen(options: CuaHostScreenOptions): HostScreen {
     const selectedPid = scope.pid;
     const app = await resolveApp(query, scope, signal);
     if (app.running && app.pid === options.selfPid)
-      throw new HostScreenError("Rakazo can't use its own window.");
+      throw new HostScreenError("Matcha bot can't use its own window.");
     if (control && !app.running && !reading)
       throw new HostScreenError("Window changed. Observe again.");
     const pid = app.running ? app.pid : await launch(app, signal);

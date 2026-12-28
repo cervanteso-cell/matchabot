@@ -12,8 +12,8 @@ export const ANTIGRAVITY_SIGN_IN_COMMAND = `agy acp --gemini-dir "$HOME/${PROFIL
 
 /**
  * The operator signs in through `agy acp --login` using the same profile as the bots. Every
- * session turns off the CLI's built-in tools, loads Rakazo's tool server up front so its calls
- * carry the server's name, and appends Rakazo's instructions to the CLI's system prompt.
+ * session turns off the CLI's built-in tools, loads Matcha bot's tool server up front so its calls
+ * carry the server's name, and appends Matcha bot's instructions to the CLI's system prompt.
  */
 export const antigravityAgent: AcpAgentDescriptor = {
   id: ANTIGRAVITY_CLI_PROVIDER_ID,
@@ -21,8 +21,8 @@ export const antigravityAgent: AcpAgentDescriptor = {
   command: "agy",
   acceptsImages: true,
   notInstalled:
-    "The Antigravity CLI is not installed on this server. Install it for the user that runs the Rakazo worker.",
-  signIn: `Run \`${ANTIGRAVITY_SIGN_IN_COMMAND}\` as the user that runs the Rakazo worker.`,
+    "The Antigravity CLI is not installed on this server. Install it for the user that runs the Matcha bot worker.",
+  signIn: `Run \`${ANTIGRAVITY_SIGN_IN_COMMAND}\` as the user that runs the Matcha bot worker.`,
   async launch({ cwd, env }) {
     const profile = await privateProfile(PROFILE_DIRECTORY, "Antigravity");
     // Antigravity 1.6.1 still runs native tools with enabledTools: [] alone.
@@ -30,7 +30,7 @@ export const antigravityAgent: AcpAgentDescriptor = {
     const agents = join(cwd, ".agents", "agents");
     await mkdir(agents, { recursive: true, mode: 0o700 });
     const temporary = join(agents, randomUUID());
-    await writeFile(temporary, "---\nname: rakazo\ndescription: Rakazo\ntools: []\n---\n", {
+    await writeFile(temporary, "---\nname: rakazo\ndescription: Matcha bot\ntools: []\n---\n", {
       mode: 0o600,
     });
     await rename(temporary, join(agents, "rakazo.md"));

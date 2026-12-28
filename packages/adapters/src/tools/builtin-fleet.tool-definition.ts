@@ -514,7 +514,7 @@ export const fleetTools: ConnectorTool[] = [
         },
         marketingEmails: {
           type: "boolean",
-          description: "false unsubscribes from Rakazo's product emails; true resubscribes.",
+          description: "false unsubscribes from Matcha bot's product emails; true resubscribes.",
         },
         composerModelPicker: {
           type: "boolean",
@@ -550,7 +550,7 @@ export const fleetTools: ConnectorTool[] = [
   {
     name: "diagnose",
     description:
-      "Only on request or after a clear Rakazo failure, inspect the previous reply's server timings, tool delays and errors in this chat. Never routine checks. Report evidence, not guesses.",
+      "Only on request or after a clear Matcha bot failure, inspect the previous reply's server timings, tool delays and errors in this chat. Never routine checks. Report evidence, not guesses.",
     inputSchema: {
       type: "object",
       properties: {
@@ -562,7 +562,7 @@ export const fleetTools: ConnectorTool[] = [
   {
     name: "feedback",
     description:
-      "Send a bug report or product feedback about Rakazo to the people who run this server. Only when the user asks you to report something. Describe what happened and what was expected in general terms; leave out names, contact details, message text, credentials and other personal details. The report already identifies this chat, bot and run.",
+      "Send a bug report or product feedback about Matcha bot to the people who run this server. Only when the user asks you to report something. Describe what happened and what was expected in general terms; leave out names, contact details, message text, credentials and other personal details. The report already identifies this chat, bot and run.",
     inputSchema: {
       type: "object",
       properties: {

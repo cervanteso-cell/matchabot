@@ -1,11 +1,11 @@
 {
   "ios": {
-    "NSCameraUsageDescription": "Rakazo usa la fotocamera per permetterti di allegare foto a un messaggio per un bot.",
-    "NSPhotoLibraryUsageDescription": "Rakazo usa la tua libreria foto per permetterti di allegare immagini a un messaggio per un bot.",
-    "NSPhotoLibraryAddUsageDescription": "Rakazo salva nella tua libreria foto le foto e i video che scarichi da Artefatti.",
-    "NSLocalNetworkUsageDescription": "Rakazo si connette a un server Rakazo self-hosted sulla tua rete locale.",
-    "NSMicrophoneUsageDescription": "Rakazo usa il microfono per le chiamate vocali con i tuoi bot.",
-    "NSSpeechRecognitionUsageDescription": "Rakazo trasforma ciò che dici in messaggi durante le chiamate vocali.",
-    "NSFaceIDUsageDescription": "Consenti a Rakazo di accedere ai dati biometrici di Face ID."
+    "NSCameraUsageDescription": "Matcha bot usa la fotocamera per permetterti di allegare foto a un messaggio per un bot.",
+    "NSPhotoLibraryUsageDescription": "Matcha bot usa la tua libreria foto per permetterti di allegare immagini a un messaggio per un bot.",
+    "NSPhotoLibraryAddUsageDescription": "Matcha bot salva nella tua libreria foto le foto e i video che scarichi da Artefatti.",
+    "NSLocalNetworkUsageDescription": "Matcha bot si connette a un server Matcha bot self-hosted sulla tua rete locale.",
+    "NSMicrophoneUsageDescription": "Matcha bot usa il microfono per le chiamate vocali con i tuoi bot.",
+    "NSSpeechRecognitionUsageDescription": "Matcha bot trasforma ciò che dici in messaggi durante le chiamate vocali.",
+    "NSFaceIDUsageDescription": "Consenti a Matcha bot di accedere ai dati biometrici di Face ID."
   }
 }

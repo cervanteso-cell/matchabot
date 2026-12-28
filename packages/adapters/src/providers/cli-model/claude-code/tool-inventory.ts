@@ -11,9 +11,9 @@ interface ToolManifestEntry {
 }
 
 /**
- * An MCP server over loopback HTTP that only lists Rakazo's tools to the CLI. It never runs one:
+ * An MCP server over loopback HTTP that only lists Matcha bot's tools to the CLI. It never runs one:
  * the CLI runs in `dontAsk` mode with nothing allowed and stops after one turn, so a tool call
- * comes back to Rakazo, which runs it with its own approvals. It serves from this process because
+ * comes back to Matcha bot, which runs it with its own approvals. It serves from this process because
  * the desktop app cannot start Node for a stdio server.
  */
 export async function startToolInventory(tools: ToolManifestEntry[]) {
@@ -78,7 +78,7 @@ function answer(
     return {
       result: {
         isError: true,
-        content: [{ type: "text", text: "Rakazo runs its tools itself." }],
+        content: [{ type: "text", text: "Matcha bot runs its tools itself." }],
       },
     };
   if (method === "ping") return { result: {} };

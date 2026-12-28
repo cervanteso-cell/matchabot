@@ -23,7 +23,7 @@ export function IntegrationCallbackPage() {
           )}
         </SectionHeading>
         <a className={buttonVariants({ size: "xl" })} href="rakazo://billing">
-          <Trans>Open Rakazo</Trans>
+          <Trans>Open Matcha bot</Trans>
         </a>
       </main>
     );

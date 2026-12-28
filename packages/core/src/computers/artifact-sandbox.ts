@@ -119,7 +119,7 @@ export function pageViewerDocument(input: {
   confirmActions?: boolean;
   /** The host reads live sources for the viewer; without it a page shows its snapshots. */
   live?: boolean;
-  /** The host reads and changes the page's lists; without it a page says to open it in Rakazo. */
+  /** The host reads and changes the page's lists; without it a page says to open it in Matcha bot. */
   lists?: boolean;
   review?: boolean;
   commentLabel?: string;

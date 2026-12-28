@@ -209,7 +209,7 @@ export function useOnboardingModel({
         ? [
             {
               value: CREDITS_OPTION,
-              label: t`Rakazo credits`,
+              label: t`Matcha bot credits`,
             },
           ]
         : []),

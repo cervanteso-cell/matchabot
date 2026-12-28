@@ -26,7 +26,7 @@ const result = await build({
   platform: "node",
   format: "esm",
   target: "node24",
-  sourcemap: true,
+  sourcemap: process.env.MATCHA_SOURCEMAP === "1",
   minifySyntax: true,
   metafile: true,
   plugins: [zodEnglishLocaleOnly, desktopLocaleCatalogFiles(localeTags)],
@@ -60,7 +60,7 @@ await build({
   platform: "node",
   format: "esm",
   target: "node24",
-  sourcemap: true,
+  sourcemap: process.env.MATCHA_SOURCEMAP === "1",
   plugins: [zodEnglishLocaleOnly, desktopLocaleCatalogFiles(localeTags)],
   banner: {
     js: 'import { createRequire } from "node:module"; const require = createRequire(import.meta.url);',

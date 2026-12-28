@@ -16,7 +16,6 @@ import {
 } from "../api/session";
 import { loadFailureKind } from "../api/user-error";
 import { explicitSignInRoute } from "../auth/auth-routing";
-import { hasSignedInBefore } from "../auth/returning-user";
 import { useAppForeground } from "../platform/app-foreground";
 import { reportMobileError } from "../platform/monitoring";
 import { formRead, queryClient, rpcQuery } from "../query/query";
@@ -45,7 +44,7 @@ export function useAppAccess() {
       queryFn: async (context) => {
         const token = await settledSessionSnapshot();
         if (!token.ok) throw new Error("Session unavailable");
-        if (!token.value) return (await hasSignedInBefore()) ? "sign-in" : "sign-up";
+        if (!token.value) return "sign-in";
         try {
           return (await me.queryFn(context)).billingEnabled ? "billing" : "self-hosted";
         } catch (error) {
